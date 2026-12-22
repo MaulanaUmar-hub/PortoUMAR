@@ -155,7 +155,7 @@ const daftar: Unggahan[] = [
       "Tema Munas: Transformasi PKBI Menuju Organisasi yang Kuat, Inklusif, dan Berkelanjutan.",
     ],
     gambar: [
-      { berkas: "munas-delegasi.webp", alt: "Delegasi berbusana daerah di depan mural Munas XVIII PKBI", lebar: 1400, tinggi: 1045 },
+      { berkas: "munas-peserta.webp", alt: "Umar sebagai peserta dari Jambi di ruang Musyawarah Nasional XVIII PKBI, Jakarta", lebar: 901, tinggi: 1600 },
     ],
   },
   {

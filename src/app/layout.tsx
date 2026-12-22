@@ -36,7 +36,8 @@ const menu: ButirMenu[] = [
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="id" className={`${anton.variable} ${isi.variable}`}>
+    // ekstensi browser (mis. QuillBot) menambah atribut ke <html> sebelum React aktif
+    <html lang="id" className={`${anton.variable} ${isi.variable}`} suppressHydrationWarning>
       <body>
         <div className="overflow-x-clip">
           <header className="naik relative z-20 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-5 py-3 md:px-10">
