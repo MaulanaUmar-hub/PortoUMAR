@@ -35,22 +35,30 @@ export default async function HalamanUnggahan({ params }: PageProps<"/unggahan/[
         <p key={p} className="mt-5 max-w-[65ch]">{p}</p>
       ))}
       {u.tautan && (
-        <p className="mt-6">
+        <p className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
           <a href={u.tautan} className="inline-flex min-h-12 items-center rounded-full bg-tinta px-7 font-bold text-white">
-            {u.kategori === "karya" ? "Baca artikel asli" : "Lihat di situs GenBI"}
+            {u.tautan.includes("genbi") ? "Lihat di situs GenBI" : u.tautan.includes("himasi") ? "Baca artikel asli" : "Buka websitenya"}
           </a>
+          {u.repo && (
+            <a href={u.repo} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
+              Lihat kode di GitHub
+            </a>
+          )}
         </p>
       )}
       <div className="mt-8 flex flex-wrap items-start gap-4">
         {u.gambar.map((g) => (
-          <div
+          <figure
             key={g.berkas}
             // gambar mendatar memakai satu baris penuh, gambar tegak berdampingan
             className={g.lebar > g.tinggi ? "w-full" : "max-w-sm min-w-0 flex-1"}
-            style={{ aspectRatio: `${g.lebar} / ${g.tinggi}` }}
+            style={{ maxWidth: g.keterangan ? g.lebar : undefined }}
           >
-            <Foto berkas={g.berkas} alt={g.alt} className="h-full w-full rounded-2xl" />
-          </div>
+            <div style={{ aspectRatio: `${g.lebar} / ${g.tinggi}` }}>
+              <Foto berkas={g.berkas} alt={g.alt} className="h-full w-full rounded-2xl" />
+            </div>
+            {g.keterangan && <figcaption className="mt-2 text-sm">{g.keterangan}</figcaption>}
+          </figure>
         ))}
       </div>
       {u.terkait && (

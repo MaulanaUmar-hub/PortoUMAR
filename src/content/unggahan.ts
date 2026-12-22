@@ -1,4 +1,4 @@
-export type Gambar = { berkas: string; alt: string; lebar: number; tinggi: number };
+export type Gambar = { berkas: string; alt: string; lebar: number; tinggi: number; keterangan?: string };
 
 export type Unggahan = {
   slug: string;
@@ -14,6 +14,7 @@ export type Unggahan = {
   gambar: Gambar[];
   // tulisan asli di situs lain
   tautan?: string;
+  repo?: string;
   // slug unggahan lain yang ditampilkan sebagai tautan
   terkait?: string[];
 };
@@ -87,6 +88,24 @@ const daftar: Unggahan[] = [
     ],
   },
   {
+    slug: "website-fams-bakery",
+    judul: "Website UMKM Fams Bakery",
+    kategori: "karya",
+    grup: "tugas-kuliah",
+    urut: "2026-06-11",
+    tanggal: "Mei–Juni 2026",
+    isi: [
+      "Proyek tim untuk mata kuliah Technopreneurship serta Komunikasi Bisnis dan Teknik: website untuk Fams Bakery, UMKM kue brownies di area Mendalo, Jambi.",
+      "Isinya katalog menu, cara pemesanan lewat WhatsApp, galeri dan testimoni pelanggan, video produk, cerita usaha, artikel, pertanyaan umum, serta peta lokasi.",
+      "Dibuat dengan HTML, CSS, dan sedikit JavaScript, tampilannya menyesuaikan layar ponsel, dan dipublikasikan di Vercel.",
+    ],
+    gambar: [
+      { berkas: "fams-bakery.webp", alt: "Halaman utama website Fams Bakery", lebar: 1280, tinggi: 800 },
+    ],
+    tautan: "https://fams-bakery.vercel.app/",
+    repo: "https://github.com/MaulanaUmar-hub/Fams-Bakery",
+  },
+  {
     slug: "website-kawan-cerito",
     judul: "Website telekonseling Kawan Cerito",
     kategori: "karya",
@@ -141,9 +160,12 @@ const daftar: Unggahan[] = [
     tanggal: "Desember 2024 sampai sekarang",
     pencapaian: "Kepala Divisi Community Development, RAJA Youth Center PKBI Jambi",
     isi: [
-      "Saya mengelola program pengembangan kapasitas remaja, merancang pelatihan keterampilan digital, mengelola data kegiatan, berkoordinasi lintas tim, dan mengelola media sosial.",
+      "Community Development adalah divisi yang berfokus pada pengembangan kapasitas remaja dan komunitas, agar mereka punya pengetahuan serta keterampilan dan bisa ikut terlibat aktif di lingkungannya.",
+      "Di divisi ini saya mengelola program pengembangan kapasitas remaja, merancang pelatihan keterampilan digital, mengelola data kegiatan, berkoordinasi lintas tim, dan mengelola media sosial.",
     ],
-    gambar: [],
+    gambar: [
+      { berkas: "community-development.webp", alt: "Umar bersama Ahmad Faiz, wakil kepala divisi Community Development", lebar: 901, tinggi: 1600, keterangan: "Saya bersama Ahmad Faiz, Wakil Kepala Divisi Community Development." },
+    ],
   },
   {
     slug: "munas-pkbi-xviii",
@@ -205,8 +227,13 @@ const daftar: Unggahan[] = [
     urut: "2025-04-13",
     tanggal: "15 Maret–13 April 2025",
     pencapaian: "Lulus Pelatihan Grand Design Remaja Berdaya Batch 1",
-    isi: ["Mengikuti dan lulus pelatihan yang diselenggarakan RAJA Youth Center PKBI Daerah Jambi."],
-    gambar: [],
+    isi: [
+      "Mengikuti dan lulus pelatihan yang diselenggarakan RAJA Youth Center PKBI Daerah Jambi.",
+      "Dokumentasi di bawah berasal dari unggahan Instagram @rajayouthcenter pada 19 Maret 2025, tentang hari kedua Implementasi Grand Design Remaja PKBI Daerah Jambi (Youth Capacity Building) dengan seruan “Membangun Gerakan Remaja yang Inklusif”.",
+    ],
+    gambar: [
+      { berkas: "grand-design-hari2.webp", alt: "Poster Youth Capacity Building, Implementasi Grand Design Remaja, dengan foto bersama peserta", lebar: 1220, tinggi: 1383, keterangan: "Sumber: Instagram @rajayouthcenter, 19 Maret 2025." },
+    ],
   },
   {
     slug: "ketua-bidang-riset-himasi",
@@ -232,15 +259,22 @@ const daftar: Unggahan[] = [
     ],
   },
   {
-    slug: "peserta-terbaik-study-club",
-    judul: "Peserta terbaik peringkat 2 Study Club HIMASI",
+    slug: "juara-kedua-study-club",
+    judul: "Juara Kedua Study Club HIMASI Batch 5 bidang Pemrograman Web",
     kategori: "organisasi",
     grup: "himasi",
-    urut: "2025-08",
-    tanggal: "Agustus 2025",
-    pencapaian: "Peserta Terbaik Peringkat 2, Study Club HIMASI",
-    isi: ["Meraih peringkat 2 peserta terbaik pada Study Club yang diselenggarakan HIMASI Universitas Jambi."],
-    gambar: [],
+    urut: "2025-08-11",
+    tanggal: "11–15 Agustus 2025",
+    pencapaian: "Juara Kedua Study Club HIMASI Batch 5, bidang Pemrograman Web",
+    isi: [
+      "Saya mengikuti Study Club HIMASI Batch 5 di kelas Pemrograman Web dan meraih Juara Kedua.",
+      "Materi kelas ini mencakup HTML, CSS, JavaScript, perancangan basis data, dan CRUD pada website sederhana. Tautan di bawah adalah liputan kegiatannya di situs HIMASI, ditulis oleh Agnela Amisha Dewi.",
+    ],
+    gambar: [
+      { berkas: "studyclub5-serah.webp", alt: "Umar menerima sertifikat peserta Study Club HIMASI", lebar: 900, tinggi: 1600 },
+      { berkas: "studyclub5-sertifikat.webp", alt: "Sertifikat Juara Kedua Study Club bidang Pemrograman Web atas nama Maulana Umar Al-Faroq", lebar: 1400, tinggi: 677 },
+    ],
+    tautan: "https://himasi.unja.ac.id/2025/08/24/study-club-batch-5-mobile-application-development-pemrograman-web-dasar/",
   },
   {
     slug: "magang-ciptareka",
@@ -317,7 +351,9 @@ const daftar: Unggahan[] = [
     urut: "2026-11-08",
     tanggal: "8 November 2026",
     isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
-    gambar: [],
+    gambar: [
+      { berkas: "sampul-ai.webp", alt: "Ilustrasi proyek Tekken 6 Native PC Port", lebar: 480, tinggi: 270, keterangan: "Sampul dari artikel di situs HIMASI." },
+    ],
     tautan: "https://himasi.unja.ac.id/2026/11/08/ai-mengubah-skena-game-dari-tekken-6-di-pc-hingga-minecraft-di-dunia-elden-ring-keren-sekaligus-mengancam/",
   },
   {
@@ -328,7 +364,9 @@ const daftar: Unggahan[] = [
     urut: "2026-08-28",
     tanggal: "28 Agustus 2026",
     isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
-    gambar: [],
+    gambar: [
+      { berkas: "sampul-sc.webp", alt: "Foto bersama peserta Study Club HIMASI Batch 6", lebar: 1400, tinggi: 1050, keterangan: "Sampul dari artikel di situs HIMASI." },
+    ],
     tautan: "https://himasi.unja.ac.id/2026/08/28/study-club-batch-6-himasi-unja-perkuat-kompetensi-ui-ux-dan-pemrograman-web-dasar/",
   },
   {
@@ -339,7 +377,9 @@ const daftar: Unggahan[] = [
     urut: "2026-05-30",
     tanggal: "30 Mei 2026",
     isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
-    gambar: [],
+    gambar: [
+      { berkas: "sampul-mythos.webp", alt: "Ilustrasi Claude Mythos dan logo Anthropic", lebar: 1013, tinggi: 675, keterangan: "Sampul dari artikel di situs HIMASI." },
+    ],
     tautan: "https://himasi.unja.ac.id/2026/05/30/mythos-dan-bayang-bayang-kesadaran-menelaah-klaim-anthropic-tentang-ai-yang-berpikir-dalam-dunia-zero-day/",
   },
   {
@@ -350,7 +390,9 @@ const daftar: Unggahan[] = [
     urut: "2026-02-21",
     tanggal: "21 Februari 2026",
     isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
-    gambar: [],
+    gambar: [
+      { berkas: "sampul-ram.webp", alt: "Ilustrasi deretan server AI", lebar: 1400, tinggi: 700, keterangan: "Sampul dari artikel di situs HIMASI." },
+    ],
     tautan: "https://himasi.unja.ac.id/2026/02/21/kelangkaan-stok-ram-di-era-ai-penyebab-dampak-durasi-tren-upaya-alternatif-produsen/",
   },
   {
