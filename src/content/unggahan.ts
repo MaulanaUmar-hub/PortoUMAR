@@ -90,6 +90,26 @@ const daftar: Unggahan[] = [
     ],
   },
   {
+    slug: "audit-ti-unh",
+    judul: "Evaluasi dan Audit Tata Kelola TI Universitas Nurdin Hamzah (COBIT 2019)",
+    kategori: "karya",
+    grup: "tugas-kuliah",
+    urut: "2026-12-13",
+    tanggal: "Juni–Desember 2026",
+    isi: [
+      "Proyek dua mata kuliah, dikerjakan dalam tim empat orang. Di Tata Kelola Teknologi Informasi kami menganalisis Design Factor COBIT 2019 untuk menentukan objektif prioritas, lalu melanjutkannya di Evaluasi dan Audit Teknologi Informasi.",
+      "Pada tahap audit saya menjadi ketua tim: berkomunikasi dengan mitra, mengoordinasikan pengumpulan kuesioner, merumuskan temuan, dan menyepakati target capability level.",
+      "Kami menyusun program kerja audit dan 373 butir kuesioner untuk lima objektif: APO03, APO07, APO12, BAI06, dan BAI10. Data dikumpulkan lewat kuesioner dan wawancara pada 25–29 November 2026.",
+      "Hasilnya diolah menjadi pengukuran capability level, analisis kesenjangan, dan rekomendasi, lalu laporan akhirnya diserahkan ke Universitas Nurdin Hamzah.",
+    ],
+    gambar: [
+      { berkas: "audit-tim.webp", alt: "Foto bersama tim evaluasi di ruang komputer", lebar: 1280, tinggi: 720 },
+      { berkas: "audit-dokumen.webp", alt: "Pertemuan membahas dokumen audit", lebar: 1600, tinggi: 1200 },
+      { berkas: "audit-diskusi.webp", alt: "Diskusi tim bersama mitra", lebar: 1600, tinggi: 900 },
+      { berkas: "audit-wawancara.webp", alt: "Wawancara dalam kegiatan evaluasi TI", lebar: 1600, tinggi: 900 },
+    ],
+  },
+  {
     slug: "pmb-online-unh",
     kartu: "kartu-pmb.webp",
     judul: "PMB Online Universitas Nurdin Hamzah (studi kasus)",
