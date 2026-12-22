@@ -12,7 +12,7 @@ export function Keterangan({ u }: { u: Unggahan }) {
   );
 }
 
-// Semua unggahan memakai kartu yang sama; foto tampil utuh di bingkai persegi.
+// Semua unggahan memakai kartu yang sama; dengan bingkai 4:3.
 export function Daftar({ unggahan }: { unggahan: Unggahan[] }) {
   if (unggahan.length === 0) {
     return (
@@ -30,17 +30,17 @@ export function Daftar({ unggahan }: { unggahan: Unggahan[] }) {
         <li key={u.slug} className="muncul relative flex min-w-0 flex-col">
           {u.gambar[0] ? (
             <Foto
-              berkas={u.gambar[0].berkas}
+              berkas={u.kartu ?? u.gambar[0].berkas}
               alt=""
-              utuh
-              latar
+              // foto mendatar mengisi bingkai; foto atau poster tegak tampil utuh
+              utuh={!u.kartu && u.gambar[0].lebar < u.gambar[0].tinggi * 1.2}
               utama={i === 0}
               ukuran="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
-              className="aspect-square rounded-2xl bg-tinta"
+              className="aspect-[4/3] rounded-lg bg-garis"
             />
           ) : (
             // tanpa foto: lengkung kuning seperti di sampul
-            <span aria-hidden="true" className="block aspect-square rounded-2xl border-2 border-tinta bg-white px-[24%] pt-[18%]">
+            <span aria-hidden="true" className="block aspect-[4/3] rounded-lg bg-garis px-[30%] pt-[14%]">
               <span className="block h-full rounded-t-full bg-kuning" />
             </span>
           )}

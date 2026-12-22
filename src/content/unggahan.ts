@@ -15,6 +15,8 @@ export type Unggahan = {
   // tulisan asli di situs lain
   tautan?: string;
   repo?: string;
+  // gambar 4:3 khusus kartu, bila gambar pertama tidak pas dipotong (mis. tangkapan layar)
+  kartu?: string;
   // slug unggahan lain yang ditampilkan sebagai tautan
   terkait?: string[];
 };
@@ -89,6 +91,7 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "pmb-online-unh",
+    kartu: "kartu-pmb.webp",
     judul: "PMB Online Universitas Nurdin Hamzah (studi kasus)",
     kategori: "karya",
     grup: "tugas-kuliah",
@@ -108,6 +111,7 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "website-fams-bakery",
+    kartu: "kartu-fams.webp",
     judul: "Website UMKM Fams Bakery",
     kategori: "karya",
     grup: "tugas-kuliah",
@@ -126,6 +130,7 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "website-kawan-cerito",
+    kartu: "kartu-cerito.webp",
     judul: "Website telekonseling Kawan Cerito",
     kategori: "karya",
     grup: "tugas-kuliah",
@@ -188,6 +193,7 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "munas-pkbi-xviii",
+    kartu: "munas-kartu.webp",
     judul: "Utusan Jambi di Musyawarah Nasional XVIII PKBI",
     kategori: "organisasi",
     grup: "pkbi",
@@ -198,6 +204,8 @@ const daftar: Unggahan[] = [
       "Tema Munas: Transformasi PKBI Menuju Organisasi yang Kuat, Inklusif, dan Berkelanjutan.",
     ],
     gambar: [
+      { berkas: "munas-bersama-1.webp", alt: "Foto bersama peserta di depan mural PKBI pada Musyawarah Nasional XVIII", lebar: 1084, tinggi: 746 },
+      { berkas: "munas-bersama-2.webp", alt: "Peserta Musyawarah Nasional XVIII PKBI berfoto di depan mural", lebar: 1081, tinggi: 741 },
       { berkas: "munas-peserta.webp", alt: "Umar sebagai peserta dari Jambi di ruang Musyawarah Nasional XVIII PKBI, Jakarta", lebar: 901, tinggi: 1600 },
     ],
   },
@@ -353,6 +361,7 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "pengujian-website-biologi",
+    kartu: "kartu-biologi.webp",
     judul: "Pengujian website Prodi Biologi FST UNJA",
     kategori: "karya",
     grup: "tugas-kuliah",
