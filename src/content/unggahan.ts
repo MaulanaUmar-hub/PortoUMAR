@@ -241,8 +241,14 @@ const daftar: Unggahan[] = [
     kategori: "organisasi",
     grup: "fornas",
     urut: "2026-11-01",
-    isi: ["Saya menjadi anggota Divisi Advokasi dan Komunikasi di Forum Remaja Nasional PKBI."],
-    gambar: [],
+    isi: [
+      "Saya menjadi anggota Divisi Advokasi dan Komunikasi di Forum Remaja Nasional PKBI.",
+      "Terpisah dari itu, menjelang Musyawarah Nasional XVIII saya masuk Tim Penyusunan Draft Deklarasi Remaja sebagai perwakilan Jambi.",
+    ],
+    kartu: "kartu-fornas-advokasi.webp",
+    gambar: [
+      { berkas: "munas-peserta.webp", alt: "Umar di ruang Musyawarah Nasional XVIII PKBI, Jakarta", lebar: 901, tinggi: 1600, keterangan: "Saya di Musyawarah Nasional XVIII PKBI, Jakarta." },
+    ],
   },
   {
     slug: "akademi-kebijakan-remaja",
