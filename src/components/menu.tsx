@@ -45,9 +45,12 @@ function Isi({ butir, path }: { butir: ButirMenu[]; path: string }) {
         aria-expanded={terbuka}
         aria-controls="menu-utama"
         onClick={() => setTerbuka(!terbuka)}
-        className="min-h-11 rounded-lg border-2 border-tinta bg-white px-4 font-bold lg:hidden"
+        aria-label="Menu"
+        className="flex size-11 items-center justify-center rounded-lg border-2 border-tinta bg-white lg:hidden"
       >
-        Menu
+        <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6 fill-none stroke-current" strokeWidth="2.5" strokeLinecap="round">
+          <path d={terbuka ? "M6 6l12 12M18 6L6 18" : "M4 6h16M4 12h16M4 18h16"} />
+        </svg>
       </button>
       <ul
         id="menu-utama"

@@ -16,7 +16,7 @@ export const hallo = {
 };
 
 export const tentang = [
-  "Mahasiswa Sistem Informasi Universitas Jambi yang memiliki ketertarikan pada pengembangan sistem, pemanfaatan teknologi informasi, dan pengelolaan data. Di luar bidang akademik, saya aktif dalam kegiatan sosial bersama PKBI, khususnya pada isu kesehatan mental serta HKSR bagi remaja.",
+  "Mahasiswa Sistem Informasi Universitas Jambi yang memiliki ketertarikan pada pengembangan sistem, pemanfaatan teknologi informasi, dan pengelolaan data. Di luar bidang akademik, saya aktif dalam kegiatan sosial bersama PKBI, khususnya pada isu kesehatan mental serta HKSR bagi remaja. Saya juga anggota Divisi Advokasi dan Komunikasi Forum Remaja Nasional PKBI.",
   "Saya percaya bahwa teknologi tidak hanya digunakan untuk mempermudah pekerjaan, tetapi juga dapat menjadi solusi atas kebutuhan masyarakat. Prinsip tersebut saya wujudkan melalui pengembangan layanan telekonseling berbasis web untuk membantu memperluas akses dukungan bagi remaja di daerah saya.",
 ];
 
@@ -36,4 +36,10 @@ export const penutup = {
     "RAJA Youth Center mengajarkan saya bahwa kepedulian akan menjadi lebih berarti ketika diwujudkan melalui tindakan. Perjalanan ini belum selesai; saya akan terus belajar, bertumbuh, dan menciptakan dampak bagi remaja di sekitar saya.",
   kutipan:
     "Karena setiap langkah kecil yang dilakukan dengan kepedulian dapat menjadi awal dari perubahan besar.",
+};
+
+// Ringkasan yang muncul saat nama di beranda diklik.
+export const ringkasan = {
+  sapaan: "Hallo, salam kenal!",
+  isi: "Aku Maulana Umar Al-Faroq, mahasiswa Sistem Informasi Universitas Jambi asal Kota Jambi. Aku ingin menghubungkan kepedulian sosial dengan teknologi. Saat ini aku menjabat Kepala Divisi Community Development di RAJA Youth Center PKBI Jambi, Ketua Bidang Riset HIMASI, serta anggota Divisi Advokasi dan Komunikasi Forum Remaja Nasional PKBI. Aku pernah magang di Ciptareka.ID, dan mengerjakan audit tata kelola TI, pengujian website, serta prototipe PMB online.",
 };

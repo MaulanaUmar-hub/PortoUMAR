@@ -236,6 +236,15 @@ const daftar: Unggahan[] = [
     ],
   },
   {
+    slug: "anggota-divisi-advokasi-komunikasi-fornas",
+    judul: "Anggota Divisi Advokasi dan Komunikasi Forum Remaja Nasional PKBI",
+    kategori: "organisasi",
+    grup: "fornas",
+    urut: "2026-11-01",
+    isi: ["Saya menjadi anggota Divisi Advokasi dan Komunikasi di Forum Remaja Nasional PKBI."],
+    gambar: [],
+  },
+  {
     slug: "akademi-kebijakan-remaja",
     judul: "Akademi Kebijakan Remaja menjelang Munas",
     kategori: "organisasi",

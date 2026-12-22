@@ -81,7 +81,7 @@ body {
 /* Efek hero: menyala bila kursor dekat (atau klik) pada teks maupun foto.
    Di layar sentuh cukup fokus, supaya efek tidak tertinggal menyala setelah disentuh. */
 @custom-variant aktif {
-  &:is(.hero:has(.pemicu:focus) *) {
+  &:is(.hero:has(.pemicu:focus-within) *) {
     @slot;
   }
   @media (hover: hover) {
@@ -167,5 +167,45 @@ body {
   }
   .ledakan .foto-penutup {
     animation: dekat 14s ease-in-out infinite alternate;
+  }
+}
+
+/* Beranda: klik nama, isi hero terseret ke kiri dan ringkasan diri masuk dari kanan. */
+.geser,
+.ringkas > * {
+  transition:
+    translate 0.9s cubic-bezier(0.65, -0.12, 0.2, 1),
+    opacity 0.6s ease;
+  transition-delay: calc(var(--urut, 0) * 80ms);
+}
+
+.ringkas > * {
+  translate: 40vw;
+  opacity: 0;
+}
+
+.terbuka .geser {
+  translate: -110vw;
+  opacity: 0;
+}
+
+.terbuka .ringkas > * {
+  translate: 0;
+  opacity: 1;
+  transition-delay: calc(250ms + var(--urut, 0) * 90ms);
+}
+
+/* di layar lebar foto dan hiasannya tidak keluar, hanya pindah ke kolom kiri */
+@media (width >= 64rem) {
+  .terbuka .geser-foto {
+    translate: calc(-58.333cqw - 17px);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .geser,
+  .ringkas > * {
+    transition: none;
   }
 }
