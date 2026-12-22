@@ -34,6 +34,7 @@ const daftar: Unggahan[] = [
       "Kegiatan pertama saya yang langsung terjun ke lapangan adalah menjadi pemateri untuk siswa SMPN 07 Kota Jambi mengenai perilaku berisiko remaja. Kegiatan tersebut dihadiri 30 siswa kelas 8. Saya bekerja sama dengan tim, dan remaja yang hadir menyukai cara penyampaian edukasi yang interaktif.",
       "Saat itu saya cukup gugup karena itu pengalaman pertama saya menjadi pemateri di khalayak umum. Tetapi itu justru memacu semangat saya untuk menjadi lebih baik lagi.",
     ],
+    kartu: "kartu-k1-foto.webp",
     gambar: [
       { berkas: "k1-foto.webp", alt: "Umar berbicara di depan siswa SMPN 07", lebar: 956, tinggi: 1600 },
       { berkas: "k1-poster.webp", alt: "Poster Radukasi di SMPN 07 Kota Jambi, 9 Mei 2025", lebar: 920, tinggi: 1600 },
@@ -51,6 +52,7 @@ const daftar: Unggahan[] = [
       "Saya diberi amanah mengikuti perayaan hari anak di PKBM Sedayu, Desa Pompa Air, Kecamatan Bajubang, yang berdampingan dengan masyarakat Suku Anak Dalam. Saya turut membantu mengedukasi peserta pendidikan Paket C di sana.",
       "Saya belajar bahwa praktik pernikahan dini di sana masih sangat tinggi dan cenderung dianggap normal. Dengan pemahaman inklusif, saya melihat mereka sebagai manusia yang membutuhkan pertolongan berupa edukasi HKSR, tanpa menghakimi.",
     ],
+    kartu: "kartu-k2-rame.webp",
     gambar: [
       { berkas: "k2-rame.webp", alt: "Foto bersama pada perayaan Hari Anak di PKBM Sedayu", lebar: 803, tinggi: 920 },
       { berkas: "k2-foto.webp", alt: "Tiga foto relawan di PKBM Sedayu", lebar: 916, tinggi: 1599 },
@@ -67,6 +69,7 @@ const daftar: Unggahan[] = [
       "Pada kegiatan ini saya berperan di balik layar. Saya dan tim membawakan edukasi dan layanan kesehatan reproduksi bertepatan dengan International Youth Day. Kami mengundang banyak organisasi dan sekolah untuk edukasi mengenai Female Genital Mutilation, ular tangga OKY, dan cek kesehatan.",
       "Saya sangat senang karena antusiasme audiens tinggi dan teman-teman RAJA Youth maksimal dalam menjalankan tugasnya.",
     ],
+    kartu: "kartu-k3-foto.webp",
     gambar: [
       { berkas: "k3-foto.webp", alt: "Tiga relawan memegang spanduk kampanye bertanda tangan", lebar: 956, tinggi: 1600 },
       { berkas: "k3-poster.webp", alt: "Poster International Youth Day 2025", lebar: 1000, tinggi: 1221 },
@@ -84,6 +87,7 @@ const daftar: Unggahan[] = [
       "Saya diundang menjadi pembicara di siaran “Jaga Malam” RRI Pro2 Provinsi Jambi untuk membahas jeratan judi online, pornografi, dan predator online yang mengintai remaja.",
       "Ini pertama kalinya saya menjadi pembicara di siaran radio. Awalnya saya sedikit canggung, tetapi dengan arahan dari host saya mendapatkan percaya diri kembali dan menutup sesi dengan senyum lebar.",
     ],
+    kartu: "kartu-k4-poster.webp",
     gambar: [
       { berkas: "k4-poster.webp", alt: "Poster siaran Jaga Malam bersama relawan PKBI Jambi", lebar: 861, tinggi: 1040 },
       { berkas: "k4-siaran.webp", alt: "Tayangan langsung studio Jaga Malam RRI Pro2", lebar: 1000, tinggi: 564 },
@@ -174,6 +178,7 @@ const daftar: Unggahan[] = [
     isi: [
       "PKBI Jambi kedatangan tamu dari Yayasan Pafito Bhakti Nusantara, dan saya ditunjuk sebagai pemateri edukasi pubertas dan kesehatan seksual dan reproduksi pada remaja. Setelah beberapa kegiatan yang saya lewati, saya akhirnya dapat lancar memberikan edukasi kepada relawan yayasan.",
     ],
+    kartu: "kartu-k6-foto.webp",
     gambar: [
       { berkas: "k6-foto.webp", alt: "Umar memaparkan materi di samping layar proyektor", lebar: 1000, tinggi: 1333 },
       { berkas: "k6-poster.webp", alt: "Poster edukasi dan layanan bersama Yayasan Pafito", lebar: 880, tinggi: 1144 },
@@ -207,6 +212,7 @@ const daftar: Unggahan[] = [
       "Community Development adalah divisi yang berfokus pada pengembangan kapasitas remaja dan komunitas, agar mereka punya pengetahuan serta keterampilan dan bisa ikut terlibat aktif di lingkungannya.",
       "Di divisi ini saya mengelola program pengembangan kapasitas remaja, merancang pelatihan keterampilan digital, mengelola data kegiatan, berkoordinasi lintas tim, dan mengelola media sosial.",
     ],
+    kartu: "kartu-community-development.webp",
     gambar: [
       { berkas: "community-development.webp", alt: "Umar bersama Ahmad Faiz, wakil kepala divisi Community Development", lebar: 901, tinggi: 1600, keterangan: "Saya bersama Ahmad Faiz, Wakil Kepala Divisi Community Development." },
     ],
@@ -278,6 +284,7 @@ const daftar: Unggahan[] = [
       "Mengikuti dan lulus pelatihan yang diselenggarakan RAJA Youth Center PKBI Daerah Jambi.",
       "Dokumentasi di bawah berasal dari unggahan Instagram @rajayouthcenter pada 19 Maret 2025, tentang hari kedua Implementasi Grand Design Remaja PKBI Daerah Jambi (Youth Capacity Building) dengan seruan “Membangun Gerakan Remaja yang Inklusif”.",
     ],
+    kartu: "kartu-grand-design-hari2.webp",
     gambar: [
       { berkas: "grand-design-hari2.webp", alt: "Poster Youth Capacity Building, Implementasi Grand Design Remaja, dengan foto bersama peserta", lebar: 1220, tinggi: 1383, keterangan: "Sumber: Instagram @rajayouthcenter, 19 Maret 2025." },
     ],
@@ -294,6 +301,7 @@ const daftar: Unggahan[] = [
       "Sebagai Ketua Bidang Riset, saya bertanggung jawab atas dua program kerja: Study Club HIMASI Batch 6 dan Artikel Riset dan Teknologi di website HIMASI.",
       "Selain itu, saya mengadakan pelatihan TI dan memetakan kebutuhan kompetensi anggota.",
     ],
+    kartu: "kartu-himasi-kabid-riset.webp",
     gambar: [
       { berkas: "himasi-kabid-riset.webp", alt: "Umar berjaket HIMASI dengan tanda pengenal Ketua Bidang Riset", lebar: 901, tinggi: 1600 },
     ],
@@ -317,6 +325,7 @@ const daftar: Unggahan[] = [
       "Saya mengikuti Study Club HIMASI Batch 5 di kelas Pemrograman Web dan meraih Juara Kedua.",
       "Materi kelas ini mencakup HTML, CSS, JavaScript, perancangan basis data, dan CRUD pada website sederhana. Tautan di bawah adalah liputan kegiatannya di situs HIMASI, ditulis oleh Agnela Amisha Dewi.",
     ],
+    kartu: "kartu-studyclub5-serah.webp",
     gambar: [
       { berkas: "studyclub5-serah.webp", alt: "Umar menerima sertifikat peserta Study Club HIMASI", lebar: 900, tinggi: 1600 },
       { berkas: "studyclub5-sertifikat.webp", alt: "Sertifikat Juara Kedua Study Club bidang Pemrograman Web atas nama Maulana Umar Al-Faroq", lebar: 1400, tinggi: 677 },
@@ -331,6 +340,7 @@ const daftar: Unggahan[] = [
     urut: "2026-01",
     tanggal: "Januari 2026",
     isi: ["Mengembangkan sistem rekam medis elektronik berbasis web dan aplikasi usaha laundry. Saya ikut menganalisis kebutuhan, mengembangkan fitur, dan mengujinya dengan CodeIgniter."],
+    kartu: "kartu-magang-tim.webp",
     gambar: [
       { berkas: "magang-ciptareka.webp", alt: "Umar berfoto bersama di depan papan nama Ciptareka.ID", lebar: 720, tinggi: 1280 },
     ],
@@ -364,6 +374,7 @@ const daftar: Unggahan[] = [
     tanggal: "10–18 Agustus 2026",
     pencapaian: "Ketua pelaksana Study Club HIMASI Universitas Jambi",
     isi: ["Menjadi ketua pelaksana program Study Club yang diselenggarakan Himpunan Mahasiswa Sistem Informasi (HIMASI) Universitas Jambi."],
+    kartu: "kartu-studyclub-1.webp",
     gambar: [
       { berkas: "studyclub-1.webp", alt: "Penyerahan bingkisan pada graduation Study Club", lebar: 788, tinggi: 1400 },
       { berkas: "studyclub-2.webp", alt: "Penyerahan bingkisan kepada peserta Study Club", lebar: 788, tinggi: 1400 },

@@ -23,6 +23,14 @@ export async function generateMetadata({ params }: PageProps<"/unggahan/[slug]">
 
 export default async function HalamanUnggahan({ params }: PageProps<"/unggahan/[slug]">) {
   const u = await cari(params);
+  // Gambar yang memakai dua kolom: sangat lebar (sertifikat) atau tidak punya pasangan di barisnya.
+  const lebarSekali = u.gambar.map((g) => g.lebar / g.tinggi > 1.9);
+  const penuh = [...lebarSekali];
+  for (let i = 0; i < penuh.length; i++) {
+    if (penuh[i]) continue;
+    if (i + 1 < penuh.length && !lebarSekali[i + 1]) i++;
+    else penuh[i] = true;
+  }
   return (
     <article className="relative mx-auto max-w-4xl px-5 py-10 md:px-10">
       <Bintang className="top-2 right-4 text-merah" />
@@ -46,20 +54,21 @@ export default async function HalamanUnggahan({ params }: PageProps<"/unggahan/[
           )}
         </p>
       )}
-      <div className="mt-8 flex flex-wrap items-start gap-4">
-        {u.gambar.map((g) => (
-          <figure
-            key={g.berkas}
-            // gambar mendatar memakai satu baris penuh, gambar tegak berdampingan
-            className={g.lebar > g.tinggi ? "w-full" : "max-w-sm min-w-0 flex-1"}
-            style={{ maxWidth: g.keterangan ? g.lebar : undefined }}
-          >
-            <div style={{ aspectRatio: `${g.lebar} / ${g.tinggi}` }}>
-              <Foto berkas={g.berkas} alt={g.alt} className="h-full w-full rounded-2xl" />
-            </div>
-            {g.keterangan && <figcaption className="mt-2 text-sm">{g.keterangan}</figcaption>}
-          </figure>
-        ))}
+      {/* ponsel satu kolom; di layar lebar gambar yang lebih dari satu disusun dua kolom */}
+      <div className={`mt-8 grid items-center gap-4 ${u.gambar.length > 1 ? "sm:grid-cols-2" : ""}`}>
+        {u.gambar.map((g, i) => {
+          // tinggi dibatasi agar satu gambar utuh muat di layar; gambar berketerangan tidak melebihi ukuran aslinya
+          const lebar = `calc(min(${u.gambar.length > 1 ? "22rem" : "28rem"}, 70vh) * ${g.lebar / g.tinggi})`;
+          const maxWidth = g.keterangan ? `min(${lebar}, ${g.lebar}px)` : lebar;
+          return (
+            <figure key={g.berkas} className={`mx-auto w-full ${penuh[i] && u.gambar.length > 1 ? "sm:col-span-2" : ""}`} style={{ maxWidth }}>
+              <div style={{ aspectRatio: `${g.lebar} / ${g.tinggi}` }}>
+                <Foto berkas={g.berkas} alt={g.alt} className="h-full w-full rounded-2xl" />
+              </div>
+              {g.keterangan && <figcaption className="mt-2 text-sm">{g.keterangan}</figcaption>}
+            </figure>
+          );
+        })}
       </div>
       {u.terkait && (
         <section className="mt-10">
