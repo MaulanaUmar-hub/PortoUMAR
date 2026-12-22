@@ -103,7 +103,6 @@ const daftar: Unggahan[] = [
     isi: [
       "Proyek dua mata kuliah, dikerjakan dalam tim empat orang. Di Tata Kelola Teknologi Informasi kami menganalisis Design Factor COBIT 2019 untuk menentukan objektif prioritas, lalu melanjutkannya di Evaluasi dan Audit Teknologi Informasi.",
       "Pada tahap audit saya menjadi ketua tim: berkomunikasi dengan mitra, mengoordinasikan pengumpulan kuesioner, merumuskan temuan, dan menyepakati target capability level.",
-      "Kami menyusun program kerja audit dan 373 butir kuesioner untuk lima objektif: APO03, APO07, APO12, BAI06, dan BAI10. Data dikumpulkan lewat kuesioner dan wawancara pada 25–29 November 2026.",
       "Hasilnya diolah menjadi pengukuran capability level, analisis kesenjangan, dan rekomendasi, lalu laporan akhirnya diserahkan ke Universitas Nurdin Hamzah.",
     ],
     gambar: [
