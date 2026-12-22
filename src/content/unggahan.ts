@@ -331,7 +331,9 @@ const daftar: Unggahan[] = [
     urut: "2026-01",
     tanggal: "Januari 2026",
     isi: ["Mengembangkan sistem rekam medis elektronik berbasis web dan aplikasi usaha laundry. Saya ikut menganalisis kebutuhan, mengembangkan fitur, dan mengujinya dengan CodeIgniter."],
-    gambar: [],
+    gambar: [
+      { berkas: "magang-ciptareka.webp", alt: "Umar berfoto bersama di depan papan nama Ciptareka.ID", lebar: 720, tinggi: 1280 },
+    ],
   },
   {
     slug: "akuntan-paruh-waktu",
