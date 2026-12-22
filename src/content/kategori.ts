@@ -18,7 +18,7 @@ export const kategori: Kategori[] = [
     ],
   },
   // Tambahkan lomba dan tempat magang di sini; submenunya muncul otomatis.
-  { slug: "kompetisi", nama: "Kompetisi", grup: [] },
+  { slug: "kompetisi", nama: "Kompetisi", grup: [{ slug: "jambi-spark", nama: "Jambi SPARK" }] },
   {
     slug: "pengalaman",
     nama: "Pengalaman",
@@ -32,6 +32,7 @@ export const kategori: Kategori[] = [
     nama: "Karya",
     grup: [
       { slug: "tugas-kuliah", nama: "Tugas kuliah" },
+      { slug: "artikel-himasi", nama: "Artikel HIMASI" },
       { slug: "proyek-pribadi", nama: "Proyek pribadi" },
     ],
   },

@@ -12,6 +12,8 @@ export type Unggahan = {
   pencapaian?: string;
   isi: string[];
   gambar: Gambar[];
+  // tulisan asli di situs lain
+  tautan?: string;
 };
 
 // Tambah unggahan di sini; menu, beranda, dan Pencapaian menyesuaikan sendiri.
@@ -212,7 +214,7 @@ const daftar: Unggahan[] = [
     urut: "2026-01",
     tanggal: "Januari 2026 sampai sekarang",
     pencapaian: "Ketua Bidang Riset, HIMASI Universitas Jambi",
-    isi: ["Mengelola program Study Club, menulis artikel untuk situs HIMASI, mengadakan pelatihan TI, dan memetakan kebutuhan kompetensi anggota."],
+    isi: ["Mengelola program Study Club, menulis artikel untuk situs HIMASI, mengadakan pelatihan TI, dan memetakan kebutuhan kompetensi anggota.", "Saya juga menjadi Penanggung Jawab program kerja artikel HIMASI."],
     gambar: [],
   },
   {
@@ -273,11 +275,11 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "anggota-genbi",
-    judul: "Anggota GenBI Provinsi Jambi",
+    judul: "Anggota GenBI Komisariat UNJA",
     kategori: "organisasi",
     grup: "genbi",
     urut: "2026-11",
-    isi: ["Bergabung bersama teman-teman GenBI Provinsi Jambi."],
+    isi: ["Saya anggota GenBI Wilayah Jambi, Komisariat Universitas Jambi, di Divisi Lingkungan Hidup. Di divisi ini saya menjadi ketua pelaksana program kerja GenBI EcoCraft."],
     gambar: [
       { berkas: "genbi.webp", alt: "Swafoto Umar dan tiga teman berseragam biru GenBI", lebar: 1400, tinggi: 933 },
     ],
@@ -292,6 +294,112 @@ const daftar: Unggahan[] = [
       "Proyek akhir mata kuliah Pengujian Perangkat Lunak, dikerjakan tim lima orang. Kami menguji fungsionalitas dan performa website dengan pengujian manual, Katalon Studio, dan Apache JMeter.",
     ],
     gambar: [],
+  },
+  {
+    slug: "artikel-ai-skena-game",
+    judul: "AI Mengubah Skena Game: Dari Tekken 6 di PC hingga Minecraft di Dunia Elden Ring, Keren Sekaligus Mengancam",
+    kategori: "karya",
+    grup: "artikel-himasi",
+    urut: "2026-11-08",
+    tanggal: "8 November 2026",
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    gambar: [],
+    tautan: "https://himasi.unja.ac.id/2026/11/08/ai-mengubah-skena-game-dari-tekken-6-di-pc-hingga-minecraft-di-dunia-elden-ring-keren-sekaligus-mengancam/",
+  },
+  {
+    slug: "artikel-study-club-batch-6",
+    judul: "Study Club Batch 6 HIMASI UNJA: Perkuat Kompetensi UI/UX dan Pemrograman Web Dasar",
+    kategori: "karya",
+    grup: "artikel-himasi",
+    urut: "2026-08-28",
+    tanggal: "28 Agustus 2026",
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    gambar: [],
+    tautan: "https://himasi.unja.ac.id/2026/08/28/study-club-batch-6-himasi-unja-perkuat-kompetensi-ui-ux-dan-pemrograman-web-dasar/",
+  },
+  {
+    slug: "artikel-mythos",
+    judul: "Mythos dan Bayang-Bayang Kesadaran: Menelaah Klaim Anthropic tentang AI yang “Berpikir” dalam Dunia Zero-Day",
+    kategori: "karya",
+    grup: "artikel-himasi",
+    urut: "2026-05-30",
+    tanggal: "30 Mei 2026",
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    gambar: [],
+    tautan: "https://himasi.unja.ac.id/2026/05/30/mythos-dan-bayang-bayang-kesadaran-menelaah-klaim-anthropic-tentang-ai-yang-berpikir-dalam-dunia-zero-day/",
+  },
+  {
+    slug: "artikel-kelangkaan-ram",
+    judul: "Kelangkaan Stok RAM di Era AI: Penyebab, Dampak, Durasi Tren & Upaya Alternatif Produsen",
+    kategori: "karya",
+    grup: "artikel-himasi",
+    urut: "2026-02-21",
+    tanggal: "21 Februari 2026",
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    gambar: [],
+    tautan: "https://himasi.unja.ac.id/2026/02/21/kelangkaan-stok-ram-di-era-ai-penyebab-dampak-durasi-tren-upaya-alternatif-produsen/",
+  },
+  {
+    slug: "lkti-jambi-spark-sevcon",
+    judul: "10 Besar Finalis LKTI Jambi SPARK 2026",
+    kategori: "kompetisi",
+    grup: "jambi-spark",
+    urut: "2026-08-18",
+    tanggal: "18 Agustus 2026",
+    pencapaian: "10 Besar Finalis Lomba Karya Tulis Ilmiah Jambi SPARK 2026, Bank Indonesia Provinsi Jambi",
+    isi: [
+      "Saya dan tim masuk 10 besar finalis lomba karya tulis ilmiah Jambi SPARK 2026 dengan karya SEVCON (Smart Event Economy).",
+      "Judul karya: Perancangan SEVCON Smart Event Economy Berbasis Web sebagai Sistem Manajemen Lapak dan Pelaporan Analitik Omzet UMKM untuk Mengukur Dampak Ekonomi Event Daerah di Provinsi Jambi.",
+      "SEVCON (Smart Event Economy) adalah rancangan sistem berbasis web untuk membantu menilai dampak ekonomi event daerah di Provinsi Jambi. Gagasannya berangkat dari keberhasilan event yang masih sering diukur dari ramainya pengunjung saja. Sistem ini menghubungkan pengelolaan lapak UMKM sebelum acara dengan pelaporan omzet setelah acara, sehingga penyelenggara punya data untuk mengevaluasi kegiatan.",
+      "Naskah lengkap tidak dipublikasikan.",
+    ],
+    gambar: [
+      { berkas: "sevcon-1.webp", alt: "Tim SEVCON di Kantor Perwakilan Bank Indonesia Jambi", lebar: 1400, tinggi: 788 },
+      { berkas: "sevcon-2.webp", alt: "Foto bersama di Kantor Perwakilan Bank Indonesia Jambi", lebar: 788, tinggi: 1400 },
+      { berkas: "sevcon-3.webp", alt: "Kolase pose Tim 7 SEVCON", lebar: 788, tinggi: 1400 },
+    ],
+    tautan: "https://official.genbijambi.com/prestasi/finalis-10-besar-jambi-spark-202-bank-indonesia-provinsi-jambi-maulana-umar-al-faroq",
+  },
+  {
+    slug: "ecocraft-tpa",
+    judul: "Ketua Pelaksana GenBI EcoCraft di TPA Talang Gulo",
+    kategori: "organisasi",
+    grup: "genbi",
+    urut: "2026-11-22",
+    tanggal: "22 November 2026",
+    isi: [
+      "Saya menjadi ketua pelaksana GenBI EcoCraft, program kerja Divisi Lingkungan Hidup GenBI Komisariat UNJA. Kegiatan ini bekerja sama dengan DLH Kota Jambi melalui TPA Talang Gulo serta Akarupa, dan diikuti 35 anggota GenBI Jambi.",
+      "Peserta belajar tentang dampak sampah, membuat manik-manik dari kertas bekas, lalu melihat langsung alur pengolahan sampah di TPA.",
+      "Artikel kegiatan di situs GenBI Jambi saya tulis bersama Siti Rohmah.",
+    ],
+    gambar: [
+      { berkas: "ecocraft-tpa-1.webp", alt: "Foto bersama peserta GenBI EcoCraft di TPA Talang Gulo", lebar: 1203, tinggi: 675 },
+      { berkas: "ecocraft-tpa-2.webp", alt: "Anggota GenBI menggulung kertas bekas menjadi manik-manik", lebar: 1159, tinggi: 773 },
+      { berkas: "ecocraft-tpa-3.webp", alt: "Penyerahan sertifikat kepada pemateri dari Akarupa", lebar: 1159, tinggi: 651 },
+      { berkas: "ecocraft-tpa-4.webp", alt: "Peserta memakai rompi dan helm saat kunjungan lapangan", lebar: 1159, tinggi: 773 },
+    ],
+    tautan: "https://official.genbijambi.com/news/genbi-ecocraft-mengubah-sampah-menjadi-karya-menjadikan-aksi-penuh-makna-di-tpa-talang-gulo-jambi",
+  },
+  {
+    slug: "ecocraft-smpn7",
+    judul: "Ketua Pelaksana GenBI EcoCraft di SMP Negeri 7 Kota Jambi",
+    kategori: "organisasi",
+    grup: "genbi",
+    urut: "2026-12-03",
+    tanggal: "3 Desember 2026",
+    pencapaian: "Ketua Pelaksana GenBI EcoCraft, GenBI Komisariat Universitas Jambi",
+    isi: [
+      "Saya menjadi ketua pelaksana GenBI EcoCraft bersama 44 siswa SMP Negeri 7 Kota Jambi.",
+      "Kegiatannya berisi edukasi Cinta, Bangga, Paham Rupiah dari Duta Muda CBP Rupiah dan praktik mengolah limbah kertas menjadi roncean.",
+      "Artikel kegiatan di situs GenBI Jambi ditulis oleh Beno Dwi Pratama dan Putri Yani.",
+    ],
+    gambar: [
+      { berkas: "ecocraft-smpn7-1.webp", alt: "Foto bersama panitia, pemateri, dan siswa SMP Negeri 7 Kota Jambi", lebar: 1280, tinggi: 960 },
+      { berkas: "ecocraft-smpn7-2.webp", alt: "Sambutan pembukaan GenBI EcoCraft di SMP Negeri 7", lebar: 1400, tinggi: 788 },
+      { berkas: "ecocraft-smpn7-3.webp", alt: "Edukasi CBP Rupiah di depan siswa", lebar: 1400, tinggi: 788 },
+      { berkas: "ecocraft-smpn7-4.webp", alt: "Penyerahan sertifikat kepada pemateri CBP Rupiah", lebar: 1400, tinggi: 788 },
+    ],
+    tautan: "https://official.genbijambi.com/news/genbi-ecocraft-dari-sampah-jadi-karya-dari-rupiah-untuk-negeri-aksi-genbi-bersama-generasi-muda-smp-negeri-7-kota-jambi",
   },
 ];
 

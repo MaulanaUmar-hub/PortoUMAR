@@ -50,7 +50,7 @@ export function Daftar({ unggahan }: { unggahan: Unggahan[] }) {
           <li key={u.slug} className="muncul relative flex gap-4 border-t-2 border-tinta py-5 md:gap-8">
             <div className="w-24 shrink-0 md:w-44">
               {u.gambar[0] ? (
-                <Foto berkas={u.gambar[0].berkas} alt="" posisi="50% 30%" className="aspect-[4/3] rounded-lg" />
+                <Foto berkas={u.gambar[0].berkas} alt="" posisi="50% 30%" ukuran="(min-width: 768px) 176px, 96px" className="aspect-[4/3] rounded-lg" />
               ) : (
                 // tanpa foto: lengkung kuning seperti di sampul
                 <span aria-hidden="true" className="block aspect-[4/3] px-[18%] pt-2">

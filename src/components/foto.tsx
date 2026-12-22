@@ -9,20 +9,23 @@ type Props = {
   posisi?: string;
   utuh?: boolean;
   utama?: boolean;
+  // Isi untuk gambar kecil: Next mengirim versi sesuai lebar ini, bukan berkas penuh.
+  ukuran?: string;
 };
 
-export function Foto({ berkas, alt, className, posisi = "50% 50%", utuh, utama }: Props) {
+export function Foto({ berkas, alt, className, posisi = "50% 50%", utuh, utama, ukuran }: Props) {
   const ada = existsSync(join(process.cwd(), "public", "foto", berkas));
 
   return (
     <div className={`overflow-hidden ${className.includes("absolute") ? "" : "relative"} ${className}`}>
       {ada ? (
-        // Berkas sudah diperkecil sendiri, jadi kuota optimasi gambar Vercel tidak terpakai.
+        // Berkas sudah diperkecil sendiri; kuota optimasi gambar Vercel hanya dipakai untuk gambar kecil.
         <Image
           src={`/foto/${berkas}`}
           alt={alt}
           fill
-          unoptimized
+          unoptimized={!ukuran}
+          sizes={ukuran}
           loading={utama ? "eager" : "lazy"}
           className={utuh ? "object-contain" : "object-cover"}
           style={{ objectPosition: posisi }}

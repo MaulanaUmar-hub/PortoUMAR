@@ -78,8 +78,18 @@ body {
   }
 }
 
-/* Efek hero: menyala bila kursor dekat (atau klik) pada teks maupun foto. */
-@custom-variant aktif (&:is(.hero:has(.pemicu:is(:hover, :focus)) *));
+/* Efek hero: menyala bila kursor dekat (atau klik) pada teks maupun foto.
+   Di layar sentuh cukup fokus, supaya efek tidak tertinggal menyala setelah disentuh. */
+@custom-variant aktif {
+  &:is(.hero:has(.pemicu:focus) *) {
+    @slot;
+  }
+  @media (hover: hover) {
+    &:is(.hero:has(.pemicu:hover) *) {
+      @slot;
+    }
+  }
+}
 
 /* Kejutan di bagian penutup: menyala saat Ledakan memberi data-ledak. */
 .percik {

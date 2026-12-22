@@ -34,6 +34,13 @@ export default async function HalamanUnggahan({ params }: PageProps<"/unggahan/[
       {u.isi.map((p) => (
         <p key={p} className="mt-5 max-w-[65ch]">{p}</p>
       ))}
+      {u.tautan && (
+        <p className="mt-6">
+          <a href={u.tautan} className="inline-flex min-h-12 items-center rounded-full bg-tinta px-7 font-bold text-white">
+            {u.kategori === "karya" ? "Baca artikel asli" : "Lihat di situs GenBI"}
+          </a>
+        </p>
+      )}
       <div className="mt-8 flex flex-wrap items-start gap-4">
         {u.gambar.map((g) => (
           <div

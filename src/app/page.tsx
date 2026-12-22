@@ -10,7 +10,7 @@ const bagian = "relative mx-auto max-w-6xl px-5 py-12 md:px-10";
 export default function Beranda() {
   return (
     <>
-        <section className={`hero ${bagian} grid items-end gap-10 pt-6 md:grid-cols-[7fr_5fr] md:pt-10 md:pb-16`}>
+        <section tabIndex={-1} className={`hero outline-none ${bagian} grid items-end gap-10 pt-6 md:grid-cols-[7fr_5fr] md:pt-10 md:pb-16`}>
           <div tabIndex={0} className="pemicu relative self-center outline-offset-8 before:absolute before:-inset-8">
             <h1 className="naik relative origin-left [--urut:1] transition-[scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-[1.04] font-judul text-[clamp(4rem,19vw,10rem)] leading-[0.98] uppercase md:text-[clamp(6rem,12vw,10rem)]">
               Personal Portfolio
@@ -25,7 +25,7 @@ export default function Beranda() {
             </div>
           </div>
           {/* before: memperluas area kursor, jadi efek mulai saat kursor mendekat */}
-          <div className="naik pemicu relative mx-auto w-full max-w-sm [--urut:3] before:absolute before:-inset-10">
+          <div tabIndex={-1} className="naik pemicu outline-none relative mx-auto w-full max-w-sm [--urut:3] before:absolute before:-inset-10">
             <Titik className="top-6 -left-10 transition-[translate] duration-500 ease-out motion-reduce:transition-none aktif:-translate-x-3 aktif:-translate-y-3" />
             <Titik className="-right-8 bottom-0 transition-[translate] duration-500 ease-out motion-reduce:transition-none aktif:translate-x-3 aktif:translate-y-3" />
             <Bintang className="-top-2 right-0 text-merah transition-[rotate,scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-150 aktif:rotate-90" />

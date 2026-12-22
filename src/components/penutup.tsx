@@ -4,16 +4,17 @@ import { Bintang, Titik } from "@/components/hiasan";
 import { Ledakan } from "@/components/ledakan";
 
 // Posisi akhir bintang, dalam persen lebar (x) dan tinggi (y) kotak.
+// `tengah`: disembunyikan di HP karena menimpa tulisan.
 const percikan = [
   { x: 7, y: 16, ukuran: "h-8 w-8", warna: "text-kuning" },
-  { x: 17, y: 52, ukuran: "h-5 w-5", warna: "text-white" },
-  { x: 9, y: 80, ukuran: "h-7 w-7", warna: "text-merah" },
+  { x: 17, y: 52, ukuran: "h-5 w-5", warna: "text-white", tengah: true },
+  { x: 9, y: 80, ukuran: "h-7 w-7", warna: "text-merah", tengah: true },
   { x: 25, y: 14, ukuran: "h-5 w-5", warna: "text-hijau" },
   { x: 22, y: 88, ukuran: "h-4 w-4", warna: "text-kuning" },
   { x: 67, y: 9, ukuran: "h-5 w-5", warna: "text-white" },
-  { x: 79, y: 27, ukuran: "h-9 w-9", warna: "text-merah" },
+  { x: 79, y: 27, ukuran: "h-9 w-9", warna: "text-merah", tengah: true },
   { x: 92, y: 12, ukuran: "h-6 w-6", warna: "text-kuning" },
-  { x: 86, y: 57, ukuran: "h-5 w-5", warna: "text-hijau" },
+  { x: 86, y: 57, ukuran: "h-5 w-5", warna: "text-hijau", tengah: true },
   { x: 91, y: 82, ukuran: "h-8 w-8", warna: "text-kuning" },
   { x: 79, y: 90, ukuran: "h-4 w-4", warna: "text-white" },
 ];
@@ -38,7 +39,7 @@ export function Penutup() {
               className="percik absolute"
               style={{ "--x": `${p.x}cqw`, "--y": `${p.y}cqh`, "--urut": i } as React.CSSProperties}
             >
-              <Bintang className={`-translate-x-1/2 -translate-y-1/2 ${p.ukuran} ${p.warna}`} />
+              <Bintang className={`-translate-x-1/2 -translate-y-1/2 ${p.ukuran} ${p.warna} ${p.tengah ? "max-md:hidden" : ""}`} />
             </span>
           ))}
         </div>
