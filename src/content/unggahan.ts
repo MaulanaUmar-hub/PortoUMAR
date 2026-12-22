@@ -219,7 +219,7 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "munas-pkbi-xviii",
-    kartu: "munas-kartu.webp",
+    kartu: "kartu-fornas-advokasi.webp",
     judul: "Utusan Jambi di Musyawarah Nasional XVIII PKBI",
     kategori: "organisasi",
     grup: "pkbi",
