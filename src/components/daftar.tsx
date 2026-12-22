@@ -12,7 +12,7 @@ export function Keterangan({ u }: { u: Unggahan }) {
   );
 }
 
-// Satu unggahan teratas tampil besar, sisanya baris.
+// Semua unggahan memakai kartu yang sama; foto tampil utuh di bingkai persegi.
 export function Daftar({ unggahan }: { unggahan: Unggahan[] }) {
   if (unggahan.length === 0) {
     return (
@@ -24,53 +24,37 @@ export function Daftar({ unggahan }: { unggahan: Unggahan[] }) {
       </p>
     );
   }
-  const [utama, ...lain] = unggahan;
-  const gambar = utama.gambar[0];
-
   return (
-    <>
-      <article className={`muncul relative mt-8 grid items-center gap-6 ${gambar ? "md:grid-cols-2" : ""}`}>
-        {gambar && (
-          <Foto berkas={gambar.berkas} alt={gambar.alt} utama posisi="50% 30%" className="aspect-[4/3] rounded-2xl" />
-        )}
-        <div>
-          <h2 className="font-judul text-3xl leading-tight uppercase md:text-5xl">
-            <Link href={`/unggahan/${utama.slug}`} className="underline-offset-4 after:absolute after:inset-0 hover:underline">
-              {utama.judul}
+    <ul className="mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+      {unggahan.map((u, i) => (
+        <li key={u.slug} className="muncul relative flex min-w-0 flex-col">
+          {u.gambar[0] ? (
+            <Foto
+              berkas={u.gambar[0].berkas}
+              alt=""
+              utuh
+              latar
+              utama={i === 0}
+              ukuran="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
+              className="aspect-square rounded-2xl bg-tinta"
+            />
+          ) : (
+            // tanpa foto: lengkung kuning seperti di sampul
+            <span aria-hidden="true" className="block aspect-square rounded-2xl border-2 border-tinta bg-white px-[24%] pt-[18%]">
+              <span className="block h-full rounded-t-full bg-kuning" />
+            </span>
+          )}
+          <h2 className="mt-4 font-judul text-2xl leading-tight uppercase">
+            <Link href={`/unggahan/${u.slug}`} className="underline-offset-4 after:absolute after:inset-0 hover:underline">
+              {u.judul}
             </Link>
           </h2>
-          <div className="mt-3">
-            <Keterangan u={utama} />
+          <div className="mt-2">
+            <Keterangan u={u} />
           </div>
-          <p className="mt-4 max-w-[60ch]">{utama.isi[0]}</p>
-        </div>
-      </article>
-      <ul className="mt-10">
-        {lain.map((u) => (
-          <li key={u.slug} className="muncul relative flex gap-4 border-t-2 border-tinta py-5 md:gap-8">
-            <div className="w-24 shrink-0 md:w-44">
-              {u.gambar[0] ? (
-                <Foto berkas={u.gambar[0].berkas} alt="" posisi="50% 30%" ukuran="(min-width: 768px) 176px, 96px" className="aspect-[4/3] rounded-lg" />
-              ) : (
-                // tanpa foto: lengkung kuning seperti di sampul
-                <span aria-hidden="true" className="block aspect-[4/3] px-[18%] pt-2">
-                  <span className="block h-full rounded-t-full bg-kuning" />
-                </span>
-              )}
-            </div>
-            <div className="min-w-0">
-              <h2 className="font-judul text-xl leading-tight uppercase md:text-3xl">
-                <Link href={`/unggahan/${u.slug}`} className="underline-offset-4 after:absolute after:inset-0 hover:underline">
-                  {u.judul}
-                </Link>
-              </h2>
-              <div className="mt-2">
-                <Keterangan u={u} />
-              </div>
-            </div>
-          </li>
-        ))}
-      </ul>
-    </>
+          <p className="mt-3 line-clamp-3 text-sm">{u.isi[0]}</p>
+        </li>
+      ))}
+    </ul>
   );
 }
