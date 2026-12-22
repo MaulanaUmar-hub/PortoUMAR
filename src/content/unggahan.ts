@@ -88,6 +88,25 @@ const daftar: Unggahan[] = [
     ],
   },
   {
+    slug: "pmb-online-unh",
+    judul: "PMB Online Universitas Nurdin Hamzah (studi kasus)",
+    kategori: "karya",
+    grup: "tugas-kuliah",
+    urut: "2026-12-16",
+    tanggal: "November–Desember 2026",
+    isi: [
+      "Proyek mata kuliah Arsitektur Sistem Perusahaan: studi kasus simulasi untuk penerimaan mahasiswa baru Universitas Nurdin Hamzah. Ini bukan situs PMB resmi universitas tersebut.",
+      "Dikerjakan tim lima orang (Kelompok 2). Peran saya CEO / Project Lead: menyusun visi, team charter, backlog, rencana proyek dan daftar risiko, roadmap, serta log perubahan.",
+      "Hasilnya rancangan arsitektur enterprise dengan TOGAF ADM dan prototipe web berbasis Laravel dan MySQL: pendaftaran dan unggah berkas, verifikasi, bukti pembayaran, pengumuman, serta ekspor data ke sistem akademik.",
+      "Validasi: skor SUS rata-rata 80,0 dari 5 pengguna proksi, dan 9 dari 10 kasus uji fungsional lulus.",
+    ],
+    gambar: [
+      { berkas: "pmb-unh.webp", alt: "Beranda prototipe PMB Online Universitas Nurdin Hamzah", lebar: 1350, tinggi: 655, keterangan: "Tampilan prototipe (tugas kuliah, bukan situs resmi)." },
+    ],
+    tautan: "https://web-pmb-production.up.railway.app/",
+    repo: "https://github.com/MaulanaUmar-hub/WEB-PMB-ONLINE",
+  },
+  {
     slug: "website-fams-bakery",
     judul: "Website UMKM Fams Bakery",
     kategori: "karya",

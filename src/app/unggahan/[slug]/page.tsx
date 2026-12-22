@@ -37,7 +37,7 @@ export default async function HalamanUnggahan({ params }: PageProps<"/unggahan/[
       {u.tautan && (
         <p className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
           <a href={u.tautan} className="inline-flex min-h-12 items-center rounded-full bg-tinta px-7 font-bold text-white">
-            {u.tautan.includes("genbi") ? "Lihat di situs GenBI" : u.tautan.includes("himasi") ? "Baca artikel asli" : "Buka websitenya"}
+            {u.tautan.includes("genbi") ? "Lihat di situs GenBI" : u.tautan.includes("himasi") ? "Baca artikel asli" : u.tautan.includes("railway") ? "Buka prototipenya" : "Buka websitenya"}
           </a>
           {u.repo && (
             <a href={u.repo} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
