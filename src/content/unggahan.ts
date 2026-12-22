@@ -265,7 +265,11 @@ const daftar: Unggahan[] = [
     tanggal: "10–18 Agustus 2026",
     pencapaian: "Ketua pelaksana Study Club HIMASI Universitas Jambi",
     isi: ["Menjadi ketua pelaksana program Study Club yang diselenggarakan Himpunan Mahasiswa Sistem Informasi (HIMASI) Universitas Jambi."],
-    gambar: [],
+    gambar: [
+      { berkas: "studyclub-1.webp", alt: "Penyerahan bingkisan pada graduation Study Club", lebar: 788, tinggi: 1400 },
+      { berkas: "studyclub-2.webp", alt: "Penyerahan bingkisan kepada peserta Study Club", lebar: 788, tinggi: 1400 },
+      { berkas: "studyclub-3.webp", alt: "Foto penyerahan bingkisan di akhir Study Club", lebar: 788, tinggi: 1400 },
+    ],
   },
   {
     slug: "anggota-genbi",

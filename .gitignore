@@ -48,5 +48,6 @@ next-env.d.ts
 .swc
 
 # catatan lokal, tidak di-upload
+/public/foto/*.jpeg
 *.md
 /docs/

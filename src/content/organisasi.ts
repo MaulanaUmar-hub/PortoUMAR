@@ -6,5 +6,5 @@ export const organisasi = [
   { nama: "RAJA Youth Center", href: "/organisasi/pkbi", logo: "logo-raja.webp" },
   { nama: "Forum Remaja Nasional PKBI", href: "/organisasi/fornas", logo: "logo-gerakan-remaja.webp" },
   { nama: "GenBI Provinsi Jambi", href: "/organisasi/genbi", logo: "logo-genbi.webp" },
-  { nama: "HIMASI Universitas Jambi", href: "/organisasi/himasi" },
+  { nama: "HIMASI Universitas Jambi", href: "/organisasi/himasi", logo: "logo-himasi.webp" },
 ];
