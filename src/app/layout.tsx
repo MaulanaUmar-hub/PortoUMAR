@@ -39,7 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="id" className={`${anton.variable} ${isi.variable}`}>
       <body>
         <div className="overflow-x-clip">
-          <header className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-5 py-3 md:px-10">
+          <header className="naik relative z-20 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-5 py-3 md:px-10">
             <Link href="/" className="flex min-h-11 items-center text-sm font-bold uppercase">
               {profil.kop}
             </Link>

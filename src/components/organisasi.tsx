@@ -5,8 +5,8 @@ import { organisasi } from "@/content/organisasi";
 export function Organisasi() {
   return (
     <ul className="mt-8 grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
-      {organisasi.map((o) => (
-        <li key={o.nama}>
+      {organisasi.map((o, i) => (
+        <li key={o.nama} className="muncul" style={{ "--urut": i } as React.CSSProperties}>
           <Link href={o.href} className="group block">
             <span className="flex h-28 items-center justify-center rounded-lg bg-white px-4">
               {o.logo ? (

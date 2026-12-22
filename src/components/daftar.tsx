@@ -29,7 +29,7 @@ export function Daftar({ unggahan }: { unggahan: Unggahan[] }) {
 
   return (
     <>
-      <article className={`relative mt-8 grid items-center gap-6 ${gambar ? "md:grid-cols-2" : ""}`}>
+      <article className={`muncul relative mt-8 grid items-center gap-6 ${gambar ? "md:grid-cols-2" : ""}`}>
         {gambar && (
           <Foto berkas={gambar.berkas} alt={gambar.alt} utama posisi="50% 30%" className="aspect-[4/3] rounded-2xl" />
         )}
@@ -47,7 +47,7 @@ export function Daftar({ unggahan }: { unggahan: Unggahan[] }) {
       </article>
       <ul className="mt-10">
         {lain.map((u) => (
-          <li key={u.slug} className="relative flex gap-4 border-t-2 border-tinta py-5 md:gap-8">
+          <li key={u.slug} className="muncul relative flex gap-4 border-t-2 border-tinta py-5 md:gap-8">
             <div className="w-24 shrink-0 md:w-44">
               {u.gambar[0] ? (
                 <Foto berkas={u.gambar[0].berkas} alt="" posisi="50% 30%" className="aspect-[4/3] rounded-lg" />
