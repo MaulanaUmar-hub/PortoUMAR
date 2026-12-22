@@ -77,3 +77,6 @@ body {
     }
   }
 }
+
+/* Efek hero: menyala bila kursor dekat (atau klik) pada teks maupun foto. */
+@custom-variant aktif (&:is(.hero:has(.pemicu:is(:hover, :focus)) *));
