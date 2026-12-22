@@ -46,3 +46,7 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+# catatan lokal, tidak di-upload
+*.md
+/docs/

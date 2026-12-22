@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Warna dan bentuk dari PDF portofolio. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-tinta: #004369;
+  --color-kuning: #fcc605;
+  --color-merah: #fe4100;
+  --color-hijau: #4ea46a;
+  --color-garis: #eef1f3;
+  --font-sans: var(--font-isi), sans-serif;
+  --font-judul: var(--font-anton), sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-white font-sans text-tinta;
+  background-image:
+    linear-gradient(var(--color-garis) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-garis) 1px, transparent 1px);
+  background-size: 40px 40px;
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-tinta);
+  outline-offset: 3px;
+}
+
+.titik {
+  background-image: radial-gradient(var(--color-tinta) 3px, transparent 3.5px);
+  background-size: 16px 16px;
+}
+
+/* bentuk empat lingkaran, seperti di slide "My journey" */
+.bunga {
+  mask-image:
+    radial-gradient(circle at 30% 30%, #000 30%, transparent 30.5%),
+    radial-gradient(circle at 70% 30%, #000 30%, transparent 30.5%),
+    radial-gradient(circle at 30% 70%, #000 30%, transparent 30.5%),
+    radial-gradient(circle at 70% 70%, #000 30%, transparent 30.5%),
+    linear-gradient(#000, #000);
+  mask-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 40% 40%;
+  mask-position: 0 0, 0 0, 0 0, 0 0, center;
+  mask-repeat: no-repeat;
+}
+
+.belah-ketupat {
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}

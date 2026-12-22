@@ -1,0 +1,56 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Keterangan } from "@/components/daftar";
+import { Foto } from "@/components/foto";
+import { Bintang, Bulat } from "@/components/hiasan";
+import { namaGrup } from "@/content/kategori";
+import { semuaUnggahan } from "@/content/unggahan";
+
+export const dynamicParams = false;
+
+export const generateStaticParams = () => semuaUnggahan.map((u) => ({ slug: u.slug }));
+
+const cari = async (params: PageProps<"/unggahan/[slug]">["params"]) => {
+  const { slug } = await params;
+  return semuaUnggahan.find((u) => u.slug === slug) ?? notFound();
+};
+
+export async function generateMetadata({ params }: PageProps<"/unggahan/[slug]">): Promise<Metadata> {
+  const u = await cari(params);
+  return { title: u.judul, description: u.isi[0] };
+}
+
+export default async function HalamanUnggahan({ params }: PageProps<"/unggahan/[slug]">) {
+  const u = await cari(params);
+  return (
+    <article className="relative mx-auto max-w-4xl px-5 py-10 md:px-10">
+      <Bintang className="top-2 right-4 text-merah" />
+      <Bulat className="top-40 right-1 bg-kuning" />
+      <h1 className="font-judul text-4xl leading-tight uppercase md:text-6xl">{u.judul}</h1>
+      <div className="mt-4">
+        <Keterangan u={u} />
+      </div>
+      {u.isi.map((p) => (
+        <p key={p} className="mt-5 max-w-[65ch]">{p}</p>
+      ))}
+      <div className="mt-8 flex flex-wrap items-start gap-4">
+        {u.gambar.map((g) => (
+          <div
+            key={g.berkas}
+            // gambar mendatar memakai satu baris penuh, gambar tegak berdampingan
+            className={g.lebar > g.tinggi ? "w-full" : "max-w-sm min-w-0 flex-1"}
+            style={{ aspectRatio: `${g.lebar} / ${g.tinggi}` }}
+          >
+            <Foto berkas={g.berkas} alt={g.alt} className="h-full w-full rounded-2xl" />
+          </div>
+        ))}
+      </div>
+      <p className="mt-8">
+        <Link href={`/${u.kategori}/${u.grup}`} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
+          Lihat semua dari {namaGrup(u)}
+        </Link>
+      </p>
+    </article>
+  );
+}
