@@ -339,9 +339,17 @@ const daftar: Unggahan[] = [
     grup: "tugas-kuliah",
     urut: "2026-12",
     isi: [
-      "Proyek akhir mata kuliah Pengujian Perangkat Lunak, dikerjakan tim lima orang. Kami menguji fungsionalitas dan performa website dengan pengujian manual, Katalon Studio, dan Apache JMeter.",
+      "Proyek akhir mata kuliah Pengujian Perangkat Lunak, dikerjakan bersama tim beranggotakan lima orang terhadap website biologi.fst.unja.ac.id.",
+      "Pengujian manual: 55 test case fungsional pada 10 modul, antara lain beranda, navigasi menu, akademik, berita, unduh, kontak, dan footer.",
+      "Pengujian otomatis: 47 test case hasil perekaman dijalankan dengan Katalon Studio, mencakup alur navigasi utama.",
+      "Pengujian performa: Apache JMeter pada sembilan halaman publik dengan skenario 10, 25, dan 50 pengguna virtual, masing-masing tiga ulangan selama 120 detik, dengan kriteria average response time, P95, dan error rate.",
+      "Pengujian usability: kuesioner System Usability Scale (SUS) diisi 10 responden.",
+      "Pengujian dilakukan dengan izin dosen pengampu.",
     ],
-    gambar: [],
+    gambar: [
+      { berkas: "uji-biologi-beranda.webp", alt: "Halaman beranda website Program Studi Biologi FST UNJA", lebar: 1600, tinggi: 917, keterangan: "Website yang diuji: halaman beranda Program Studi Biologi FST UNJA." },
+      { berkas: "uji-biologi-jmeter.webp", alt: "Dashboard Apache JMeter untuk pengujian performa sembilan halaman", lebar: 1600, tinggi: 920, keterangan: "Dashboard Apache JMeter dari pengujian performa." },
+    ],
   },
   {
     slug: "artikel-ai-skena-game",
