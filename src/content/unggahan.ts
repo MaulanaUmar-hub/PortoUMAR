@@ -14,6 +14,8 @@ export type Unggahan = {
   gambar: Gambar[];
   // tulisan asli di situs lain
   tautan?: string;
+  // slug unggahan lain yang ditampilkan sebagai tautan
+  terkait?: string[];
 };
 
 // Tambah unggahan di sini; menu, beranda, dan Pencapaian menyesuaikan sendiri.
@@ -214,8 +216,20 @@ const daftar: Unggahan[] = [
     urut: "2026-01",
     tanggal: "Januari 2026 sampai sekarang",
     pencapaian: "Ketua Bidang Riset, HIMASI Universitas Jambi",
-    isi: ["Mengelola program Study Club, menulis artikel untuk situs HIMASI, mengadakan pelatihan TI, dan memetakan kebutuhan kompetensi anggota.", "Saya juga menjadi Penanggung Jawab program kerja artikel HIMASI."],
-    gambar: [],
+    isi: [
+      "Sebagai Ketua Bidang Riset, saya bertanggung jawab atas dua program kerja: Study Club HIMASI Batch 6 dan Artikel Riset dan Teknologi di website HIMASI.",
+      "Selain itu, saya mengadakan pelatihan TI dan memetakan kebutuhan kompetensi anggota.",
+    ],
+    gambar: [
+      { berkas: "himasi-kabid-riset.webp", alt: "Umar berjaket HIMASI dengan tanda pengenal Ketua Bidang Riset", lebar: 901, tinggi: 1600 },
+    ],
+    terkait: [
+      "ketua-pelaksana-study-club",
+      "artikel-ai-skena-game",
+      "artikel-study-club-batch-6",
+      "artikel-mythos",
+      "artikel-kelangkaan-ram",
+    ],
   },
   {
     slug: "peserta-terbaik-study-club",
@@ -260,7 +274,7 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "ketua-pelaksana-study-club",
-    judul: "Ketua pelaksana Study Club HIMASI",
+    judul: "Ketua pelaksana Study Club HIMASI Batch 6",
     kategori: "organisasi",
     grup: "himasi",
     urut: "2026-08-10",
@@ -302,7 +316,7 @@ const daftar: Unggahan[] = [
     grup: "artikel-himasi",
     urut: "2026-11-08",
     tanggal: "8 November 2026",
-    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
     gambar: [],
     tautan: "https://himasi.unja.ac.id/2026/11/08/ai-mengubah-skena-game-dari-tekken-6-di-pc-hingga-minecraft-di-dunia-elden-ring-keren-sekaligus-mengancam/",
   },
@@ -313,7 +327,7 @@ const daftar: Unggahan[] = [
     grup: "artikel-himasi",
     urut: "2026-08-28",
     tanggal: "28 Agustus 2026",
-    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
     gambar: [],
     tautan: "https://himasi.unja.ac.id/2026/08/28/study-club-batch-6-himasi-unja-perkuat-kompetensi-ui-ux-dan-pemrograman-web-dasar/",
   },
@@ -324,7 +338,7 @@ const daftar: Unggahan[] = [
     grup: "artikel-himasi",
     urut: "2026-05-30",
     tanggal: "30 Mei 2026",
-    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
     gambar: [],
     tautan: "https://himasi.unja.ac.id/2026/05/30/mythos-dan-bayang-bayang-kesadaran-menelaah-klaim-anthropic-tentang-ai-yang-berpikir-dalam-dunia-zero-day/",
   },
@@ -335,7 +349,7 @@ const daftar: Unggahan[] = [
     grup: "artikel-himasi",
     urut: "2026-02-21",
     tanggal: "21 Februari 2026",
-    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja artikel."],
+    isi: ["Artikel yang saya tulis untuk situs HIMASI Universitas Jambi. Di HIMASI, saya Penanggung Jawab program kerja Artikel Riset dan Teknologi."],
     gambar: [],
     tautan: "https://himasi.unja.ac.id/2026/02/21/kelangkaan-stok-ram-di-era-ai-penyebab-dampak-durasi-tren-upaya-alternatif-produsen/",
   },

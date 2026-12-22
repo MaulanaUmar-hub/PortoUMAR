@@ -53,6 +53,23 @@ export default async function HalamanUnggahan({ params }: PageProps<"/unggahan/[
           </div>
         ))}
       </div>
+      {u.terkait && (
+        <section className="mt-10">
+          <h2 className="font-judul text-2xl uppercase">Program dan artikel terkait</h2>
+          <ul className="mt-3 divide-y divide-tinta/20">
+            {semuaUnggahan
+              .filter((t) => u.terkait?.includes(t.slug))
+              .map((t) => (
+                <li key={t.slug}>
+                  <Link href={`/unggahan/${t.slug}`} className="block py-3 font-bold underline underline-offset-4">
+                    {t.judul}
+                  </Link>
+                  <span className="block pb-3 text-sm">{t.tanggal}</span>
+                </li>
+              ))}
+          </ul>
+        </section>
+      )}
       <p className="mt-8">
         <Link href={`/${u.kategori}/${u.grup}`} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
           Lihat semua dari {namaGrup(u)}
