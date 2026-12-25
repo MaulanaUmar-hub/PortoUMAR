@@ -53,7 +53,7 @@ export function Penutup() {
             collaborate!
           </p>
           <p className="mx-auto mt-5 max-w-[42ch] text-white">Punya ide kegiatan atau proyek? Ayo kerjakan bareng.</p>
-          <div className="mt-6 flex flex-wrap justify-center gap-4">
+          <div className="mt-6 flex flex-wrap justify-center gap-4 transition-[margin] duration-500 ease-out has-[[aria-expanded=false]]:-mb-4 motion-reduce:transition-none">
             <Hubungi email={profil.email} tombol={tombol} />
             <Link href="/karya" className={`${tombol} border-2 border-white text-white`}>
               Lihat karya saya
