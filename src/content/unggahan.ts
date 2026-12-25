@@ -263,8 +263,13 @@ const daftar: Unggahan[] = [
     ],
     gambar: [
       { berkas: "akademi-pembukaan.webp", alt: "Sambutan pembukaan Akademi Kebijakan Remaja", lebar: 1400, tinggi: 788 },
+      { berkas: "akademi-tema.webp", alt: "Sesi Akademi Kebijakan Remaja di depan layar bertema kegiatan", lebar: 1600, tinggi: 900 },
       { berkas: "akademi-materi.webp", alt: "Sesi materi tentang kebijakan PKBI", lebar: 1400, tinggi: 1050 },
+      { berkas: "akademi-perlindungan.webp", alt: "Materi kebijakan pencegahan dan perlindungan dari kekerasan dan eksploitasi seksual", lebar: 1600, tinggi: 900 },
+      { berkas: "akademi-forum.webp", alt: "Peserta duduk melingkar mengikuti sesi Akademi Kebijakan Remaja", lebar: 1600, tinggi: 900 },
+      { berkas: "akademi-pendapat.webp", alt: "Seorang peserta menyampaikan pendapat dalam sesi diskusi", lebar: 1600, tinggi: 900 },
       { berkas: "akademi-diskusi.webp", alt: "Diskusi kelompok peserta dengan kertas catatan", lebar: 908, tinggi: 1400 },
+      { berkas: "akademi-kelompok.webp", alt: "Peserta berdiri di depan ruangan dalam salah satu sesi", lebar: 903, tinggi: 1600 },
     ],
   },
   {
