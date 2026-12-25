@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { Foto } from "@/components/foto";
 import { Bintang, Titik } from "@/components/hiasan";
+import { Hubungi } from "@/components/hubungi";
 import { Ledakan } from "@/components/ledakan";
+import { profil } from "@/content/beranda";
 
 // Posisi akhir bintang, dalam persen lebar (x) dan tinggi (y) kotak.
 // `tengah`: disembunyikan di HP karena menimpa tulisan.
@@ -52,9 +54,7 @@ export function Penutup() {
           </p>
           <p className="mx-auto mt-5 max-w-[42ch] text-white">Punya ide kegiatan atau proyek? Ayo kerjakan bareng.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
-            <Link href="/tentang#kontak" className={`${tombol} bg-kuning text-tinta`}>
-              Hubungi saya
-            </Link>
+            <Hubungi email={profil.email} tombol={tombol} />
             <Link href="/karya" className={`${tombol} border-2 border-white text-white`}>
               Lihat karya saya
             </Link>
