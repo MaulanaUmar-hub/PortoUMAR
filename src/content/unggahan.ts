@@ -244,8 +244,9 @@ const daftar: Unggahan[] = [
       "Saya menjadi anggota Divisi Advokasi dan Komunikasi di Forum Remaja Nasional PKBI.",
       "Terpisah dari itu, menjelang Musyawarah Nasional XVIII saya masuk Tim Penyusunan Draft Deklarasi Remaja sebagai perwakilan Jambi.",
     ],
-    kartu: "kartu-fornas-advokasi.webp",
+    kartu: "munas-kartu.webp",
     gambar: [
+      { berkas: "munas-bersama-1.webp", alt: "Umar berfoto bersama di depan mural PKBI pada Musyawarah Nasional XVIII", lebar: 1084, tinggi: 746, keterangan: "Saya (belakang, berkacamata) di Musyawarah Nasional XVIII PKBI, Jakarta." },
       { berkas: "munas-peserta.webp", alt: "Umar di ruang Musyawarah Nasional XVIII PKBI, Jakarta", lebar: 901, tinggi: 1600, keterangan: "Saya di Musyawarah Nasional XVIII PKBI, Jakarta." },
     ],
   },
