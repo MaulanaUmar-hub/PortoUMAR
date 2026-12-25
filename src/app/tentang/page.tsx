@@ -113,8 +113,20 @@ export default function Tentang() {
         <section id="kontak" className={bagian}>
           <h2 className={h2}>Kontak</h2>
           <p className="mt-4">
+            {/* <wbr> membuat alamat panjang terpotong di "@" pada layar sempit */}
+            <a href={`mailto:${profil.email}`} className="inline-block min-h-11 max-w-full py-2.5 font-bold underline underline-offset-4 [overflow-wrap:anywhere]">
+              {profil.email.split("@")[0]}
+              <wbr />@{profil.email.split("@")[1]}
+            </a>
+          </p>
+          <p>
             <a href={profil.github} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
               GitHub MaulanaUmar-hub
+            </a>
+          </p>
+          <p>
+            <a href={`https://www.instagram.com/${profil.instagram}/`} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
+              Instagram @{profil.instagram}
             </a>
           </p>
         </section>

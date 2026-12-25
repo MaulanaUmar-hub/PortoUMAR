@@ -3,7 +3,9 @@
 export const profil = {
   nama: "Maulana Umar A.F",
   kop: "Maulana Umar - 2026",
+  email: "maulanaumaralfaroq@suarapkbi.com",
   github: "https://github.com/MaulanaUmar-hub",
+  instagram: "faroq_817",
 };
 
 export const hallo = {
