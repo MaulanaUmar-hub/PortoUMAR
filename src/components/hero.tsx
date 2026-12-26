@@ -39,7 +39,10 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
         <div inert={terbuka} className="pemicu relative self-center before:absolute before:-inset-8">
           <div className="geser" style={urut(0)}>
             <h1 className="naik relative origin-left [--urut:1] transition-[scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-[1.04] font-judul text-[clamp(4rem,19vw,10rem)] leading-[0.98] uppercase md:text-[clamp(6rem,12vw,10rem)]">
-              Personal Portfolio
+              {/* baris dipatah setelah nama depan supaya "A.F" tidak tertinggal sendirian */}
+              {profil.nama.split(" ")[0]}
+              <br />
+              {profil.nama.split(" ").slice(1).join(" ")}
             </h1>
           </div>
           <div className="geser relative" style={urut(1)}>
@@ -50,15 +53,13 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
                 ref={nama}
                 type="button"
                 aria-expanded={terbuka}
-                aria-describedby="ajakan-kenalan"
                 onClick={() => setTerbuka(true)}
                 className="relative cursor-pointer rounded-lg bg-tinta px-8 py-3 text-lg tracking-widest text-white uppercase transition-[scale,border-radius] duration-500 ease-out motion-reduce:transition-none aktif:scale-105 aktif:rounded-[2rem]"
               >
-                {profil.nama}
+                Ayo kenalan!
               </button>
               <Bintang className="top-1/2 -right-12 -mt-3.5 scale-0 text-merah transition-[rotate,scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-125 aktif:rotate-90" />
             </div>
-            <p id="ajakan-kenalan" className="naik mt-3 text-sm md:mt-5 font-bold [--urut:3]">Klik namaku untuk kenalan →</p>
             <noscript>
               <Link href="/tentang" className="font-bold underline">Kenali aku di halaman Tentang</Link>
             </noscript>
