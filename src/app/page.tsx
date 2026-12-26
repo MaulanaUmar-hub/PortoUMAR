@@ -14,7 +14,7 @@ export default function Beranda() {
           potretKecil={<Foto berkas="potret.webp" alt="" posisi="50% 20%" className="size-24 rounded-full bg-kuning" />}
         />
 
-        <section className={bagian}>
+        <section className={`${bagian} max-md:pt-4`}>
           <h2 className="muncul font-judul text-4xl uppercase md:text-6xl">Organisasi</h2>
           <Organisasi />
         </section>

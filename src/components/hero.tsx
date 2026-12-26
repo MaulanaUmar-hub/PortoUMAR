@@ -32,7 +32,7 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
       ref={bagian}
       tabIndex={-1}
       onKeyDown={(e) => e.key === "Escape" && setTerbuka(false)}
-      className={`hero ${terbuka ? "terbuka" : ""} @container relative mx-auto grid max-w-6xl overflow-x-clip px-5 pt-3 pb-12 outline-none md:px-10 md:pt-10 md:pb-16`}
+      className={`hero ${terbuka ? "terbuka" : ""} @container relative mx-auto grid max-w-6xl overflow-x-clip px-5 pt-3 pb-6 outline-none md:px-10 md:pt-10 md:pb-16`}
     >
       {/* dua lapisan di sel yang sama: tampilan awal dan ringkasan */}
       <div className="col-start-1 row-start-1 grid content-start items-end md:content-stretch md:grid-cols-[7fr_5fr] md:gap-10">
@@ -91,7 +91,10 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
 
       <div
         inert={!terbuka}
-        className={`ringkas col-start-1 row-start-1 w-full self-center justify-self-end lg:w-[54%] ${terbuka ? "" : "pointer-events-none"}`}
+        className={`ringkas col-start-1 row-start-1 w-full self-center justify-self-end lg:w-[54%] ${
+          // saat tertutup, di layar kecil ringkasan keluar dari alur supaya tidak menyisakan ruang kosong di bawah foto
+          terbuka ? "" : "pointer-events-none max-lg:absolute max-lg:inset-x-5 max-lg:top-3 max-lg:w-auto md:max-lg:inset-x-10"
+        }`}
       >
         <div className="lg:hidden" style={urut(0)}>{potretKecil}</div>
         <h2 ref={judul} tabIndex={-1} style={urut(1)} className="mt-4 font-judul text-5xl leading-[1.05] uppercase outline-none md:text-6xl lg:mt-0">

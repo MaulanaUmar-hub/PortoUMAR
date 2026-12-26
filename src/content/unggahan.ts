@@ -377,13 +377,22 @@ const daftar: Unggahan[] = [
   },
   {
     slug: "website-desa-mendalo-indah",
-    judul: "Prototipe website Desa Mendalo Indah",
+    judul: "Prototipe website BUMDes Desa Mendalo Indah",
     kategori: "karya",
     grup: "tugas-kuliah",
     urut: "2025-06",
     tanggal: "2025",
-    isi: ["Proyek mata kuliah Analisis dan Perancangan Sistem Informasi dengan metode Waterfall. Peran saya: analisis kebutuhan, sitemap, wireframe, dan pengembangan antarmuka."],
-    gambar: [],
+    isi: [
+      "Proyek mata kuliah Analisis dan Perancangan Sistem Informasi dengan metode Waterfall. Peran saya: analisis kebutuhan, sitemap, wireframe, dan pengembangan antarmuka.",
+      "Hasilnya prototipe Figma untuk BUMDes Mahesa Jaya di Desa Mendalo Indah, Muaro Jambi: beranda dengan unit usaha (laundry, pulsa, dan hasil panen), testimoni, dan galeri, halaman struktur pengurus, serta halaman login.",
+    ],
+    kartu: "kartu-bumdes.webp",
+    gambar: [
+      { berkas: "bumdes-beranda.webp", alt: "Beranda prototipe website BUMDes Mahesa Jaya", lebar: 1280, tinggi: 800 },
+      { berkas: "bumdes-unit.webp", alt: "Bagian unit usaha: laundry, pulsa, dan hasil panen", lebar: 1280, tinggi: 600 },
+      { berkas: "bumdes-login.webp", alt: "Halaman login prototipe", lebar: 1280, tinggi: 800 },
+    ],
+    tautan: "https://www.figma.com/proto/wpY2ednEOXZhCq5PPypWMb/web-bumdes?node-id=140-998&starting-point-node-id=140%3A998&scaling=scale-down-width",
   },
   {
     slug: "ketua-pelaksana-study-club",
