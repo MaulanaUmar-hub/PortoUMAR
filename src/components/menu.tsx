@@ -6,12 +6,32 @@ import { useEffect, useRef, useState } from "react";
 
 export type ButirMenu = { href: string; nama: string; anak?: { href: string; nama: string }[] };
 
+// Buka lewat hover hanya di navbar desktop dengan mouse/trackpad; sentuh tetap ketuk.
+const bisaHover = () => window.matchMedia("(min-width: 64rem) and (hover: hover) and (pointer: fine)").matches;
+
 const tautan = "flex min-h-11 items-center underline-offset-4 hover:underline";
 
 function Isi({ butir, path }: { butir: ButirMenu[]; path: string }) {
   const [terbuka, setTerbuka] = useState(false); // menu di HP
   const [sub, setSub] = useState<string | null>(null);
   const nav = useRef<HTMLElement>(null);
+  const jeda = useRef<number>(undefined); // jeda tutup supaya tidak berkedip
+
+  useEffect(() => () => window.clearTimeout(jeda.current), []);
+
+  const masuk = (href: string) => {
+    if (!bisaHover()) return;
+    window.clearTimeout(jeda.current);
+    setSub(href);
+  };
+  const keluar = (li: HTMLElement, href: string) => {
+    if (!bisaHover()) return;
+    window.clearTimeout(jeda.current);
+    jeda.current = window.setTimeout(() => {
+      // Pengguna keyboard yang fokusnya masih di dalam tidak ikut tertutup.
+      if (!li.querySelector(":focus-visible")) setSub((s) => (s === href ? null : s));
+    }, 200);
+  };
 
   useEffect(() => {
     const tekan = (e: KeyboardEvent) => {
@@ -60,6 +80,8 @@ function Isi({ butir, path }: { butir: ButirMenu[]; path: string }) {
           <li
             key={b.href}
             className="relative"
+            onPointerEnter={b.anak ? () => masuk(b.href) : undefined}
+            onPointerLeave={b.anak ? (e) => keluar(e.currentTarget, b.href) : undefined}
             onBlur={(e) => {
               if (!e.currentTarget.contains(e.relatedTarget)) setSub((s) => (s === b.href ? null : s));
             }}
@@ -69,7 +91,8 @@ function Isi({ butir, path }: { butir: ButirMenu[]; path: string }) {
                 <button
                   type="button"
                   aria-expanded={sub === b.href}
-                  onClick={() => setSub(sub === b.href ? null : b.href)}
+                  // Klik mouse setelah hover tidak menutup lagi; keyboard (detail 0) tetap buka-tutup.
+                  onClick={(e) => setSub(e.detail > 0 && bisaHover() ? b.href : sub === b.href ? null : b.href)}
                   className={`flex min-h-11 items-center gap-1.5 ${aktif(b.href)}`}
                 >
                   {b.nama}
@@ -79,7 +102,7 @@ function Isi({ butir, path }: { butir: ButirMenu[]; path: string }) {
                 </button>
                 <ul
                   hidden={sub !== b.href}
-                  className="border-tinta pl-4 lg:absolute lg:top-full lg:right-0 lg:z-20 lg:min-w-52 lg:rounded-lg lg:border-2 lg:bg-white lg:px-4 lg:py-1"
+                  className="border-tinta pl-4 lg:absolute lg:top-full lg:right-0 lg:z-20 lg:min-w-52 lg:rounded-lg lg:border-2 lg:bg-white lg:px-4 lg:py-1 lg:transition-[opacity,translate,display] lg:transition-discrete lg:duration-200 lg:starting:-translate-y-1 lg:starting:opacity-0 lg:[&[hidden]]:-translate-y-1 lg:[&[hidden]]:opacity-0 motion-reduce:transition-none"
                 >
                   <li>
                     <Link href={b.href} onClick={tutup} className={tautan}>
