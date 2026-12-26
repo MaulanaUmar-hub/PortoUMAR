@@ -78,6 +78,68 @@ body {
   }
 }
 
+/* Tirai pembuka beranda: navy lalu kuning terangkat, tepi bawahnya melengkung seperti lengkung di foto. */
+.pembuka {
+  display: none;
+}
+
+.tirai {
+  position: absolute;
+  inset: 0;
+}
+
+.tirai::after {
+  content: "";
+  position: absolute;
+  inset: calc(100% - 1px) 0 auto;
+  height: 16vh;
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+  background: inherit;
+}
+
+@keyframes angkat {
+  to {
+    translate: 0 calc(-100% - 16vh);
+  }
+}
+
+@keyframes letus {
+  from {
+    scale: 0;
+    rotate: -180deg;
+  }
+}
+
+/* setelah selesai, tirai tidak lagi menghalangi klik */
+@keyframes usai {
+  to {
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pembuka {
+    display: block;
+    animation: usai 0s 1.55s forwards;
+  }
+  .tirai {
+    animation: angkat 0.55s cubic-bezier(0.7, 0, 0.2, 1) var(--telat) forwards;
+  }
+  .tanpa-pembuka .pembuka {
+    display: none;
+  }
+  .letus {
+    animation: letus 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) var(--telat) backwards;
+  }
+  .timbul {
+    animation: naik 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) var(--telat) backwards;
+  }
+  /* isi beranda baru naik setelah tirai terangkat */
+  html:not(.tanpa-pembuka) body:has(.pembuka) .naik {
+    animation-delay: calc(1.1s + var(--urut, 0) * 110ms);
+  }
+}
+
 /* Efek hero: menyala bila kursor dekat (atau klik) pada teks maupun foto.
    Di layar sentuh cukup fokus, supaya efek tidak tertinggal menyala setelah disentuh. */
 @custom-variant aktif {

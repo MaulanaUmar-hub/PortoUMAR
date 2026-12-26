@@ -3,6 +3,7 @@ import { Anton } from "next/font/google";
 import localFont from "next/font/local";
 import Link from "next/link";
 import { Menu, type ButirMenu } from "@/components/menu";
+import { Pembuka } from "@/components/pembuka";
 import { Penutup } from "@/components/penutup";
 import { hallo, profil } from "@/content/beranda";
 import { kategori } from "@/content/kategori";
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     // ekstensi browser (mis. QuillBot) menambah atribut ke <html> sebelum React aktif
     <html lang="id" className={`${anton.variable} ${isi.variable}`} suppressHydrationWarning>
       <body>
+        <Pembuka />
         <div className="overflow-x-clip">
           <header className="naik relative z-20 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-5 py-3 md:px-10">
             <Link href="/" className="flex min-h-11 items-center text-sm font-bold uppercase">

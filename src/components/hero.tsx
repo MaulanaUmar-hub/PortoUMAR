@@ -32,10 +32,10 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
       ref={bagian}
       tabIndex={-1}
       onKeyDown={(e) => e.key === "Escape" && setTerbuka(false)}
-      className={`hero ${terbuka ? "terbuka" : ""} @container relative mx-auto grid max-w-6xl overflow-x-clip px-5 pt-6 pb-12 outline-none md:px-10 md:pt-10 md:pb-16`}
+      className={`hero ${terbuka ? "terbuka" : ""} @container relative mx-auto grid max-w-6xl overflow-x-clip px-5 pt-3 pb-12 outline-none md:px-10 md:pt-10 md:pb-16`}
     >
       {/* dua lapisan di sel yang sama: tampilan awal dan ringkasan */}
-      <div className="col-start-1 row-start-1 grid items-end gap-10 md:grid-cols-[7fr_5fr]">
+      <div className="col-start-1 row-start-1 grid content-start items-end md:content-stretch md:grid-cols-[7fr_5fr] md:gap-10">
         <div inert={terbuka} className="pemicu relative self-center before:absolute before:-inset-8">
           <div className="geser" style={urut(0)}>
             <h1 className="naik relative origin-left [--urut:1] transition-[scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-[1.04] font-judul text-[clamp(4rem,19vw,10rem)] leading-[0.98] uppercase md:text-[clamp(6rem,12vw,10rem)]">
@@ -43,7 +43,7 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
             </h1>
           </div>
           <div className="geser relative" style={urut(1)}>
-            <div className="naik relative mt-6 inline-block [--urut:2]">
+            <div className="naik relative mt-4 inline-block [--urut:2] md:mt-6">
               {/* alas kuning di belakang nama, bergeser keluar seperti lengkung di foto */}
               <span aria-hidden="true" className="absolute inset-0 rounded-lg bg-kuning transition-[translate,rotate,border-radius] duration-500 ease-out motion-reduce:transition-none aktif:translate-x-3 aktif:translate-y-3 aktif:-rotate-2 aktif:rounded-[2rem]" />
               <button
@@ -58,7 +58,7 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
               </button>
               <Bintang className="top-1/2 -right-12 -mt-3.5 scale-0 text-merah transition-[rotate,scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-125 aktif:rotate-90" />
             </div>
-            <p id="ajakan-kenalan" className="naik mt-5 text-sm font-bold [--urut:3]">Klik namaku untuk kenalan →</p>
+            <p id="ajakan-kenalan" className="naik mt-3 text-sm md:mt-5 font-bold [--urut:3]">Klik namaku untuk kenalan →</p>
             <noscript>
               <Link href="/tentang" className="font-bold underline">Kenali aku di halaman Tentang</Link>
             </noscript>
@@ -66,7 +66,7 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
         </div>
 
         {/* before: memperluas area kursor, jadi efek mulai saat kursor mendekat */}
-        <div tabIndex={-1} className="naik pemicu relative mx-auto w-full max-w-sm outline-none [--urut:3] before:absolute before:-inset-10">
+        <div tabIndex={-1} className="naik pemicu relative mx-auto -mt-3 w-full max-w-sm md:mt-0 outline-none [--urut:3] before:absolute before:-inset-10">
           <div className={lapis} style={urut(4)}>
             <Titik className="top-6 -left-10 transition-[translate] duration-500 ease-out motion-reduce:transition-none aktif:-translate-x-3 aktif:-translate-y-3" />
             <Titik className="-right-8 bottom-0 transition-[translate] duration-500 ease-out motion-reduce:transition-none aktif:translate-x-3 aktif:translate-y-3" />
@@ -84,7 +84,7 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
           <div className={lapis} style={urut(5)}>
             <Bintang className="-top-2 right-0 text-merah transition-[rotate,scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-150 aktif:rotate-90" />
             <Bintang className="bottom-10 -left-8 text-hijau transition-[rotate,scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-150 aktif:-rotate-90" />
-            <Bulat className="top-0 left-4 bg-kuning transition-[translate,scale] duration-500 ease-out motion-reduce:transition-none aktif:-translate-y-4 aktif:scale-150" />
+            <Bulat className="top-8 left-4 md:top-0 bg-kuning transition-[translate,scale] duration-500 ease-out motion-reduce:transition-none aktif:-translate-y-4 aktif:scale-150" />
           </div>
         </div>
       </div>
