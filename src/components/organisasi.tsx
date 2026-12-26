@@ -18,6 +18,7 @@ export function Organisasi() {
               )}
             </span>
             <span className="mt-3 block text-balance text-center text-sm font-bold underline-offset-4 group-hover:underline">{o.nama}</span>
+            {o.induk && <span className="block text-center text-xs">di bawah {o.induk}</span>}
           </Link>
         </li>
       ))}

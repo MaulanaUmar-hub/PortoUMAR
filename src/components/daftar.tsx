@@ -7,6 +7,8 @@ export function Keterangan({ u }: { u: Unggahan }) {
   return (
     <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
       <span className="rounded-lg bg-tinta px-3 py-0.5 font-bold text-white">{namaGrup(u)}</span>
+      {/* RAJA Youth Center berada di bawah PKBI Jambi */}
+      {u.grup === "pkbi" && <span className="rounded-lg border-2 border-tinta bg-white px-2.5 font-bold">RAJA Youth Center</span>}
       {u.tanggal && <span className="font-bold">{u.tanggal}</span>}
     </p>
   );
