@@ -36,7 +36,7 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
     >
       {/* dua lapisan di sel yang sama: tampilan awal dan ringkasan */}
       <div className="col-start-1 row-start-1 grid content-start items-end md:content-stretch md:grid-cols-[7fr_5fr] md:gap-10">
-        <div inert={terbuka} className="pemicu relative self-center before:absolute before:-inset-8">
+        <div inert={terbuka} className="pemicu relative self-center before:absolute before:-inset-8 max-md:z-10 max-md:before:hidden">
           <div className="geser" style={urut(0)}>
             <h1 className="naik relative origin-left [--urut:1] transition-[scale] duration-500 ease-out motion-reduce:transition-none aktif:scale-[1.04] font-judul text-[clamp(4rem,19vw,10rem)] leading-[0.98] uppercase md:text-[clamp(6rem,12vw,10rem)]">
               {/* baris dipatah setelah nama depan supaya "A.F" tidak tertinggal sendirian */}
@@ -66,8 +66,9 @@ export function Hero({ potret, potretKecil }: { potret: React.ReactNode; potretK
           </div>
         </div>
 
-        {/* before: memperluas area kursor, jadi efek mulai saat kursor mendekat */}
-        <div tabIndex={-1} className="naik pemicu relative mx-auto -mt-3 w-full max-w-sm md:mt-0 outline-none [--urut:3] before:absolute before:-inset-10">
+        {/* before: memperluas area kursor, jadi efek mulai saat kursor mendekat.
+            Di HP dimatikan: di susunan satu kolom area itu menutupi tombol "Ayo kenalan!". */}
+        <div tabIndex={-1} className="naik pemicu relative mx-auto -mt-3 w-full max-w-sm md:mt-0 outline-none [--urut:3] before:absolute before:-inset-10 max-md:before:hidden">
           <div className={lapis} style={urut(4)}>
             <Titik className="top-6 -left-10 transition-[translate] duration-500 ease-out motion-reduce:transition-none aktif:-translate-x-3 aktif:-translate-y-3" />
             <Titik className="-right-8 bottom-0 transition-[translate] duration-500 ease-out motion-reduce:transition-none aktif:translate-x-3 aktif:translate-y-3" />
