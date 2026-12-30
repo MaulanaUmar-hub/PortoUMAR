@@ -10,8 +10,8 @@ export default function Beranda() {
   return (
     <>
         <Hero
-          potret={<Foto berkas="potret-himasi-2.webp" alt="Potret Umar berjaket Sistem Informasi" utuh utama posisi="50% 100%" className="aspect-[9/10]" />}
-          potretKecil={<Foto berkas="potret-himasi-2.webp" alt="" posisi="50% 20%" className="size-24 rounded-full bg-kuning" />}
+          potret={<Foto berkas="potret-himasi-3.webp" alt="Potret Umar berjaket Sistem Informasi" utuh utama posisi="50% 100%" className="aspect-[9/10]" />}
+          potretKecil={<Foto berkas="potret-himasi-3.webp" alt="" posisi="50% 20%" className="size-24 rounded-full bg-kuning" />}
         />
 
         <section className={`${bagian} max-md:pt-4`}>
